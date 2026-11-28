@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import datetime
 import urllib.request
@@ -34,7 +35,7 @@ Talablar:
 1. Faqat o'zbek tilida (lotin yozuvida), xatosiz yoz.
 2. Uzunligi: 80–150 so'z.
 3. Boshida qiziqtiruvchi bitta jumla va mos emoji bo'lsin.
-4. Masala bo'lsa, javobni <tg-spoiler>...</tg-spoiler> ichiga yoz.
+4. Masala bo'lsa, javobni (va qisqa yechimni) bitta <tg-spoiler>...</tg-spoiler> ichiga yoz va uni albatta </tg-spoiler> bilan yop. Spoiler ichida boshqa teg (<b> va h.k.) ishlatma.
 5. Hisoblarni ikki marta tekshir: javob 100% to'g'ri bo'lishi shart.
 6. Darajalarni x², x³ ko'rinishida yoz. LaTeX, ** va # belgilarini ishlatma. Qalin yozuv uchun faqat <b>...</b> ishlat. < va > belgilarini matematik belgi sifatida ishlatma, o'rniga "kichik", "katta" so'zlarini yoz.
 7. Oxirida obunachiga savol yoki chaqiriq ber (masalan: "Javobingizni izohlarda yozing 👇").
@@ -60,7 +61,7 @@ javob = post_json(
     "https://api.anthropic.com/v1/messages",
     {
         "model": MODEL,
-        "max_tokens": 1000,
+        "max_tokens": 2500,
         "messages": [{"role": "user", "content": PROMPT}],
     },
     {"x-api-key": API_KEY, "anthropic-version": "2023-06-01"},
@@ -68,13 +69,22 @@ javob = post_json(
 matn = "".join(b.get("text", "") for b in javob["content"] if b.get("type") == "text").strip()
 print("POST MATNI:\n", matn)
 
+# Yopilmay qolgan teglarni yopish
+for teg in ("tg-spoiler", "b"):
+    ochiq = matn.count(f"<{teg}>") - matn.count(f"</{teg}>")
+    if ochiq > 0:
+        matn += f"</{teg}>" * ochiq
+
 # 2. Bot kanalga joylaydi
 tg_url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 try:
     post_json(tg_url, {"chat_id": CHANNEL, "text": matn, "parse_mode": "HTML"})
 except SystemExit as e:
-    # HTML xato bo'lsa, oddiy matn sifatida yuboradi
+    if "parse entities" not in str(e):
+        raise  # boshqa xato (masalan, bot admin emas) – to'xtatamiz
+    # HTML xato bo'lsa, teglarsiz oddiy matn sifatida yuboradi
     print("HTML bilan yuborilmadi, oddiy matn sifatida yuborilmoqda:", e)
-    post_json(tg_url, {"chat_id": CHANNEL, "text": matn})
+    oddiy = re.sub(r"</?(b|i|u|tg-spoiler)>", "", matn)
+    post_json(tg_url, {"chat_id": CHANNEL, "text": oddiy})
 
 print("Post kanalga joylandi ✅")

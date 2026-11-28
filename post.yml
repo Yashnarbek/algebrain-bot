@@ -1,0 +1,18 @@
+name: Kunlik post
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # har kuni 08:00 (Toshkent vaqti)
+  workflow_dispatch:       # qo'lda sinab ko'rish uchun
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post joylash
+        run: python post.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHANNEL: ${{ secrets.CHANNEL }}

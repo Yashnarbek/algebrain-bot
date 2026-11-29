@@ -1,8 +1,10 @@
 {
  "sana": "2026-11-29",
  "xabar_idlar": [
-  401
+  403
  ],
- "post": "🪜 Bitta zinapoya bilan Gauss usulini sinab ko'ramizmi?\n\n<b>Haftalik challenge: g'ishtlar zinasi</b>\n\nUsta g'ishtlardan zina terdi. Birinchi qatorda 4 ta g'isht bor. Keyingi har bir qatorda oldingisidan 3 tadan ko'p g'isht qo'yilgan. Hammasi bo'lib 175 ta g'isht ishlatilgan.\n\nSavol: zina nechta qatordan iborat va oxirgi qatorda nechta g'isht bor?\n\n💡 Maslahat: qatorlardagi g'ishtlarni yozib chiqing va birinchi hamda oxirgi sonlarni juftlab qo'shib ko'ring.\n\nJavob:\n<tg-spoiler>Qatorlar: 4, 7, 10, 13, ... Qatorlar soni 10 ta, oxirgi qatorda 31 ta g'isht bor. Tekshiruv: 4+31=35, 7+28=35, 10+25=35, 13+22=35, 16+19=35. Bunday 5 ta juft bor, 5 · 35 = 175. Demak, 10 qator, oxirgisida 31 ta g'isht.</tg-spoiler>\n\nSiz qanday yo'l bilan topdingiz: sanabmi yoki juftlabmi? Javobingizni izohlarda yozing 👇\n\n🧠 Algebrain | @mathyuksalish",
- "e_lon_qilindi": true
+ "post": "🔍 Ikki qator bir-biriga duch kelganda nima bo'ladi?\n\n<b>Haftalik challenge: progressiya</b>\n\nIkkita sonlar qatori berilgan:\n\n<b>A:</b> 5, 8, 11, 14, 17, ...\n<b>B:</b> 2, 9, 16, 23, 30, ...\n\nIkkala qator ham cheksiz davom etadi, qonuniyat esa har birida o'zgarmaydi. Ba'zi sonlar ikkala qatorda ham uchraydi. Masalan, 23 sonini A qatorda ham, B qatorda ham uchratish mumkin.\n\n❓ <b>Savol:</b> 100 dan kichik bo'lgan, ikkala qatorda ham uchraydigan barcha sonlarning yig'indisini toping.\n\nShoshilmang: avval qatorlarning qonuniyatini aniqlang, so'ng umumiy sonlar o'zaro qanday bog'langanini kuzating. Ehtimol, ularning ham o'z qonuniyati bor! 😉\n\nJavobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!\n\n🧠 Algebrain | @mathyuksalish",
+ "javob": "218",
+ "yechim": "A qatorda sonlar 3 ga bo'lganda 2 qoldiq beradi (5 dan boshlab), B qatorda esa 7 ga bo'lganda 2 qoldiq beradi (2 dan boshlab). Umumiy sonlar 3 va 7 ga bo'lganda 2 qoldiq qoldirishi kerak, ya'ni ular 21 ga bo'lganda ham 2 qoldiq beradi: 2, 23, 44, 65, 86, 107... Son 2 A qatorda yo'q (A 5 dan boshlanadi), shuning uchun u mos kelmaydi. 100 dan kichik umumiy sonlar: 23, 44, 65, 86. Yig'indi: 23 + 44 + 65 + 86 = 218.",
+ "e_lon_qilindi": false
 }

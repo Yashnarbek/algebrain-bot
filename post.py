@@ -5,6 +5,7 @@ import random
 import datetime
 import urllib.request
 import urllib.error
+import uuid
 
 API_KEY = os.environ["ANTHROPIC_API_KEY"]
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
@@ -49,7 +50,10 @@ KUNLAR = [
       "eng katta qiymat (tengsizlik orqali)", "kombinatorika", "geometriya va algebra",
       "qoldiqlar va daraja"]),
 ]
+YORLIQLAR = ["Algebraik masala", "Miya mashqi", "Tipik xato", "Olimpiada masalasi",
+             "Tezkor hisoblash", "Hayotdagi algebra", "Haftalik challenge"]
 post_turi, mavzular = KUNLAR[now.weekday()]
+yorliq = YORLIQLAR[now.weekday()]
 mavzu = random.choice(mavzular)
 daraja = random.choice(["5–6-sinf", "7–8-sinf", "9–11-sinf"])
 
@@ -81,8 +85,9 @@ Talablar:
 6. Darajalarni x², x³ ko'rinishida yoz. LaTeX, ** va # belgilarini ishlatma. Qalin yozuv uchun faqat <b>...</b> ishlat. < va > belgilarini matematik belgi sifatida ishlatma, o'rniga "kichik", "katta" so'zlarini yoz.
 7. Oxirida obunachiga savol yoki chaqiriq ber (masalan: "Javobingizni izohlarda yozing 👇").
 8. Post oxirgi qatori: 🧠 Algebrain | {CHANNEL}
-9. Postdan keyin, ALOHIDA qatorda, shunday yoz: ###MAVZU: <bu post masalasining 10–15 so'zli qisqa tavsifi>
-10. Boshqa hech qanday izoh yoki kirish so'zi qo'shma."""
+9. Postdan keyin, ALOHIDA qatorda, shunday yoz: ###RASM: <rasmga yoziladigan asosiy matn – masala sharti yoki asosiy formula, 90 belgidan oshmasin, emoji va tegsiz, javobni oshkor qilmasin>
+10. Undan keyin, ALOHIDA qatorda: ###MAVZU: <bu post masalasining 10–15 so'zli qisqa tavsifi>
+11. Boshqa hech qanday izoh yoki kirish so'zi qo'shma."""
 
 
 def post_json(url, payload, headers=None):
@@ -115,7 +120,13 @@ qisqa = f"{post_turi} – {mavzu}"
 m = re.search(r"###\s*MAVZU:\s*(.+)", matn)
 if m:
     qisqa = m.group(1).strip()
-    matn = matn[:m.start()].strip()
+rasm_matni = mavzu
+r = re.search(r"###\s*RASM:\s*(.+)", matn)
+if r:
+    rasm_matni = r.group(1).strip()
+birinchi = re.search(r"###\s*(RASM|MAVZU):", matn)
+if birinchi:
+    matn = matn[:birinchi.start()].strip()
 print("MAVZU:", mavzu, "| DARAJA:", daraja)
 print("POST MATNI:\n", matn)
 
@@ -125,19 +136,77 @@ for teg in ("tg-spoiler", "b"):
     if ochiq > 0:
         matn += f"</{teg}>" * ochiq
 
-# 2. Bot kanalga joylaydi
-tg_url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
+# 2. Rasm yasash
+rasm = None
 try:
-    post_json(tg_url, {"chat_id": CHANNEL, "text": matn, "parse_mode": "HTML"})
-except SystemExit as e:
-    if "parse entities" not in str(e):
-        raise  # boshqa xato (masalan, bot admin emas) – to'xtatamiz
-    # HTML xato bo'lsa, teglarsiz oddiy matn sifatida yuboradi
-    print("HTML bilan yuborilmadi, oddiy matn sifatida yuborilmoqda:", e)
-    oddiy = re.sub(r"</?(b|i|u|tg-spoiler)>", "", matn)
-    post_json(tg_url, {"chat_id": CHANNEL, "text": oddiy})
+    import rasm as rasm_modul
+    rasm = rasm_modul.yasash(rasm_matni, yorliq, CHANNEL, now.weekday())
+except Exception as e:
+    print("Rasm yasalmadi, faqat matn yuboriladi:", e)
 
-# 3. Tarixga yozib qo'yish
+
+def rasm_yuborish(fayl, izoh=None, html=True):
+    """Telegram'ga rasm yuboradi (multipart/form-data)."""
+    chegara = uuid.uuid4().hex
+    maydonlar = {"chat_id": CHANNEL}
+    if izoh:
+        maydonlar["caption"] = izoh
+        if html:
+            maydonlar["parse_mode"] = "HTML"
+    tana = b""
+    for k, v in maydonlar.items():
+        tana += f"--{chegara}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode("utf-8")
+    with open(fayl, "rb") as f:
+        tana += (f"--{chegara}\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"post.png\"\r\n"
+                 "Content-Type: image/png\r\n\r\n").encode("utf-8") + f.read() + b"\r\n"
+    tana += f"--{chegara}--\r\n".encode("utf-8")
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{BOT_TOKEN}/sendPhoto", data=tana,
+        headers={"content-type": f"multipart/form-data; boundary={chegara}"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"XATO {e.code}: {e.read().decode('utf-8')}")
+
+
+def matn_yuborish(t):
+    tg_url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
+    try:
+        return post_json(tg_url, {"chat_id": CHANNEL, "text": t, "parse_mode": "HTML"})
+    except SystemExit as e:
+        if "parse entities" not in str(e):
+            raise
+        print("HTML bilan yuborilmadi, oddiy matn sifatida yuborilmoqda:", e)
+        return post_json(tg_url, {"chat_id": CHANNEL, "text": re.sub(r"</?(b|i|u|tg-spoiler)>", "", t)})
+
+
+# 3. Kanalga joylash
+javoblar = []
+korinadigan_uzunlik = len(re.sub(r"<[^>]+>", "", matn))
+if rasm and korinadigan_uzunlik <= 1000:
+    # Rasm + matn bitta postda (izoh sifatida)
+    try:
+        javoblar.append(rasm_yuborish(rasm, matn))
+    except SystemExit as e:
+        if "parse entities" not in str(e):
+            raise
+        print("HTML bilan yuborilmadi, oddiy matn sifatida yuborilmoqda:", e)
+        javoblar.append(rasm_yuborish(rasm, re.sub(r"</?(b|i|u|tg-spoiler)>", "", matn), html=False))
+elif rasm:
+    # Matn uzun – avval rasm, keyin matn
+    javoblar.append(rasm_yuborish(rasm))
+    javoblar.append(matn_yuborish(matn))
+else:
+    javoblar.append(matn_yuborish(matn))
+
+# Kechki natijalar uchun bugungi post ma'lumotini saqlash
+xabar_idlar = [j["result"]["message_id"] for j in javoblar if j and j.get("ok")]
+with open("bugun.json", "w", encoding="utf-8") as f:
+    json.dump({"sana": now.strftime("%Y-%m-%d"), "xabar_idlar": xabar_idlar,
+               "post": matn, "e_lon_qilindi": False}, f, ensure_ascii=False, indent=1)
+
+# 4. Tarixga yozib qo'yish
 with open(TARIX_FAYL, "a", encoding="utf-8") as f:
     f.write(f"{now.strftime('%Y-%m-%d')}: {qisqa}\n")
 

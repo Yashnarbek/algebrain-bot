@@ -1,10 +1,10 @@
 {
  "sana": "2026-11-29",
  "xabar_idlar": [
-  405
+  406
  ],
- "post": "Bitta tenglama, ikkita noma'lum qiymat – qanday qilib topasiz? 🧩\n\n<b>Haftalik challenge: funksional tenglama</b>\n\nBarcha haqiqiy x sonlar uchun aniqlangan f funksiya har bir x da quyidagi tenglikni qanoatlantiradi:\n\nf(x) + 2·f(2 − x) = 15 − 3x\n\n<b>f(2026) ning qiymatini toping.</b>\n\nFunksiyani qo'lda \"topib\" bo'lmaydi, shuning uchun x o'rniga o'zingiz mos ifodani qo'yib ko'ring. Bu yerda yodlash emas, fikrlash kerak 😉\n\nJavobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!\n\n🧠 Algebrain | @mathyuksalish",
- "javob": "6079",
- "yechim": "Tenglikda x o'rniga 2 − x qo'yamiz: f(2 − x) + 2f(x) = 15 − 3(2 − x) = 9 + 3x.\nBu tenglikni 2 ga ko'paytiramiz: 4f(x) + 2f(2 − x) = 18 + 6x.\nUndan berilgan f(x) + 2f(2 − x) = 15 − 3x ni ayiramiz: 3f(x) = 3 + 9x.\nDemak, f(x) = 3x + 1.\nTekshiruv: f(x) + 2f(2 − x) = 3x + 1 + 2(7 − 3x) = 15 − 3x. To'g'ri.\nf(2026) = 3·2026 + 1 = 6079.",
+ "post": "🔢 Ikki ulkan daraja yig‘indisining oxirgi ikki raqamini topa olasizmi?\n\nBugungi haftalik challenge – qoldiqlar va daraja mavzusida.\n\n<b>Masala:</b>\n7²⁰²⁶ + 3²⁰²⁶ yig‘indisining oxirgi ikki raqamini toping.\n\nKalkulyator ham, kompyuter ham yordam bermaydi: bunday sonni to‘g‘ridan-to‘g‘ri hisoblab bo‘lmaydi. Bu yerda faqat mantiq va qoldiqlar qonuniyatini payqash kerak. 🧩\n\nJavobingizni izohlarda yozing 👇 To‘g‘ri javob va yechim – bugun kechqurun!\n\n🧠 Algebrain | @mathyuksalish",
+ "javob": "78",
+ "yechim": "Oxirgi ikki raqam – sonning 100 ga bo‘lingandagi qoldig‘i.\n7² = 49, 7⁴ = 2401 ≡ 1 (mod 100). 2026 = 4·506 + 2, demak 7²⁰²⁶ ≡ 7² = 49.\n3¹⁰ = 59049 ≡ 49, 3²⁰ ≡ 49² = 2401 ≡ 1 (mod 100).\n2026 = 20·101 + 6, demak 3²⁰²⁶ ≡ 3⁶ = 729 ≡ 29.\nYig‘indi: 49 + 29 = 78. Oxirgi ikki raqam 78.",
  "e_lon_qilindi": false
 }

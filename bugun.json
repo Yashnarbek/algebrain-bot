@@ -1,10 +1,10 @@
 {
  "sana": "2026-11-29",
  "xabar_idlar": [
-  403
+  405
  ],
- "post": "🔍 Ikki qator bir-biriga duch kelganda nima bo'ladi?\n\n<b>Haftalik challenge: progressiya</b>\n\nIkkita sonlar qatori berilgan:\n\n<b>A:</b> 5, 8, 11, 14, 17, ...\n<b>B:</b> 2, 9, 16, 23, 30, ...\n\nIkkala qator ham cheksiz davom etadi, qonuniyat esa har birida o'zgarmaydi. Ba'zi sonlar ikkala qatorda ham uchraydi. Masalan, 23 sonini A qatorda ham, B qatorda ham uchratish mumkin.\n\n❓ <b>Savol:</b> 100 dan kichik bo'lgan, ikkala qatorda ham uchraydigan barcha sonlarning yig'indisini toping.\n\nShoshilmang: avval qatorlarning qonuniyatini aniqlang, so'ng umumiy sonlar o'zaro qanday bog'langanini kuzating. Ehtimol, ularning ham o'z qonuniyati bor! 😉\n\nJavobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!\n\n🧠 Algebrain | @mathyuksalish",
- "javob": "218",
- "yechim": "A qatorda sonlar 3 ga bo'lganda 2 qoldiq beradi (5 dan boshlab), B qatorda esa 7 ga bo'lganda 2 qoldiq beradi (2 dan boshlab). Umumiy sonlar 3 va 7 ga bo'lganda 2 qoldiq qoldirishi kerak, ya'ni ular 21 ga bo'lganda ham 2 qoldiq beradi: 2, 23, 44, 65, 86, 107... Son 2 A qatorda yo'q (A 5 dan boshlanadi), shuning uchun u mos kelmaydi. 100 dan kichik umumiy sonlar: 23, 44, 65, 86. Yig'indi: 23 + 44 + 65 + 86 = 218.",
- "e_lon_qilindi": true
+ "post": "Bitta tenglama, ikkita noma'lum qiymat – qanday qilib topasiz? 🧩\n\n<b>Haftalik challenge: funksional tenglama</b>\n\nBarcha haqiqiy x sonlar uchun aniqlangan f funksiya har bir x da quyidagi tenglikni qanoatlantiradi:\n\nf(x) + 2·f(2 − x) = 15 − 3x\n\n<b>f(2026) ning qiymatini toping.</b>\n\nFunksiyani qo'lda \"topib\" bo'lmaydi, shuning uchun x o'rniga o'zingiz mos ifodani qo'yib ko'ring. Bu yerda yodlash emas, fikrlash kerak 😉\n\nJavobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!\n\n🧠 Algebrain | @mathyuksalish",
+ "javob": "6079",
+ "yechim": "Tenglikda x o'rniga 2 − x qo'yamiz: f(2 − x) + 2f(x) = 15 − 3(2 − x) = 9 + 3x.\nBu tenglikni 2 ga ko'paytiramiz: 4f(x) + 2f(2 − x) = 18 + 6x.\nUndan berilgan f(x) + 2f(2 − x) = 15 − 3x ni ayiramiz: 3f(x) = 3 + 9x.\nDemak, f(x) = 3x + 1.\nTekshiruv: f(x) + 2f(2 − x) = 3x + 1 + 2(7 − 3x) = 15 − 3x. To'g'ri.\nf(2026) = 3·2026 + 1 = 6079.",
+ "e_lon_qilindi": false
 }

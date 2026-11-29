@@ -1,0 +1,28 @@
+name: Kunlik natijalar
+
+on:
+  schedule:
+    - cron: "37 16 * * *"   # har kuni ~21:37 (Toshkent)
+  workflow_dispatch:         # qo'lda sinab ko'rish uchun
+
+permissions:
+  contents: write
+
+jobs:
+  natija:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Natijalarni e'lon qilish
+        run: python natija.py
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHANNEL: ${{ secrets.CHANNEL }}
+      - name: Holatni saqlash
+        run: |
+          git config user.name "algebrain-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add bugun.json
+          git commit -m "Natijalar e'lon qilindi" || echo "O'zgarish yo'q"
+          git push

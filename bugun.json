@@ -1,0 +1,8 @@
+{
+ "sana": "2026-11-29",
+ "xabar_idlar": [
+  401
+ ],
+ "post": "🪜 Bitta zinapoya bilan Gauss usulini sinab ko'ramizmi?\n\n<b>Haftalik challenge: g'ishtlar zinasi</b>\n\nUsta g'ishtlardan zina terdi. Birinchi qatorda 4 ta g'isht bor. Keyingi har bir qatorda oldingisidan 3 tadan ko'p g'isht qo'yilgan. Hammasi bo'lib 175 ta g'isht ishlatilgan.\n\nSavol: zina nechta qatordan iborat va oxirgi qatorda nechta g'isht bor?\n\n💡 Maslahat: qatorlardagi g'ishtlarni yozib chiqing va birinchi hamda oxirgi sonlarni juftlab qo'shib ko'ring.\n\nJavob:\n<tg-spoiler>Qatorlar: 4, 7, 10, 13, ... Qatorlar soni 10 ta, oxirgi qatorda 31 ta g'isht bor. Tekshiruv: 4+31=35, 7+28=35, 10+25=35, 13+22=35, 16+19=35. Bunday 5 ta juft bor, 5 · 35 = 175. Demak, 10 qator, oxirgisida 31 ta g'isht.</tg-spoiler>\n\nSiz qanday yo'l bilan topdingiz: sanabmi yoki juftlabmi? Javobingizni izohlarda yozing 👇\n\n🧠 Algebrain | @mathyuksalish",
+ "e_lon_qilindi": false
+}

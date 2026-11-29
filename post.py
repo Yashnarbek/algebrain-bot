@@ -80,14 +80,17 @@ Talablar:
 1. Faqat o'zbek tilida (lotin yozuvida), xatosiz yoz.
 2. Uzunligi: 80–150 so'z.
 3. Boshida qiziqtiruvchi bitta jumla va mos emoji bo'lsin.
-4. Masala bo'lsa, javobni (va qisqa yechimni) bitta <tg-spoiler>...</tg-spoiler> ichiga yoz va uni albatta </tg-spoiler> bilan yop. Spoiler ichida boshqa teg (<b> va h.k.) ishlatma.
+4. Masala yoki savol bo'lsa, postda JAVOB HAM, YECHIM HAM, ISHORA HAM BO'LMASIN – o'quvchilar o'zlari yechib, izohda javob yozishsin. Javob va yechim kechqurun alohida e'lon qilinadi.
 5. Hisoblarni ikki marta tekshir: javob 100% to'g'ri bo'lishi shart.
 6. Darajalarni x², x³ ko'rinishida yoz. LaTeX, ** va # belgilarini ishlatma. Qalin yozuv uchun faqat <b>...</b> ishlat. < va > belgilarini matematik belgi sifatida ishlatma, o'rniga "kichik", "katta" so'zlarini yoz.
-7. Oxirida obunachiga savol yoki chaqiriq ber (masalan: "Javobingizni izohlarda yozing 👇").
+7. Oxirida chaqiriq ber (masalan: "Javobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!").
 8. Post oxirgi qatori: 🧠 Algebrain | {CHANNEL}
-9. Postdan keyin, ALOHIDA qatorda, shunday yoz: ###RASM: <rasmga yoziladigan asosiy matn – masala sharti yoki asosiy formula, 90 belgidan oshmasin, emoji va tegsiz, javobni oshkor qilmasin>
-10. Undan keyin, ALOHIDA qatorda: ###MAVZU: <bu post masalasining 10–15 so'zli qisqa tavsifi>
-11. Boshqa hech qanday izoh yoki kirish so'zi qo'shma."""
+9. Postdan keyin (masala bo'lsa) ALOHIDA qatorda: ###JAVOB: <faqat yakuniy javob>
+   Keyingi qatorda: ###YECHIM: <3–6 qatorli qisqa, tushunarli yechim; teg ishlatma>
+   Masala bo'lmasa, bu ikki qatorni yozma.
+10. Keyin ALOHIDA qatorda: ###RASM: <rasmga yoziladigan asosiy matn – masala sharti yoki asosiy formula, 90 belgidan oshmasin, emoji va tegsiz, javobni oshkor qilmasin>
+11. Oxirida ALOHIDA qatorda: ###MAVZU: <bu post masalasining 10–15 so'zli qisqa tavsifi>
+12. Boshqa hech qanday izoh yoki kirish so'zi qo'shma."""
 
 
 def post_json(url, payload, headers=None):
@@ -116,19 +119,27 @@ javob = post_json(
 matn = "".join(b.get("text", "") for b in javob["content"] if b.get("type") == "text").strip()
 
 # Mavzu qatorini ajratib olish (kanalga chiqmaydi)
-qisqa = f"{post_turi} – {mavzu}"
-m = re.search(r"###\s*MAVZU:\s*(.+)", matn)
-if m:
-    qisqa = m.group(1).strip()
-rasm_matni = mavzu
-r = re.search(r"###\s*RASM:\s*(.+)", matn)
-if r:
-    rasm_matni = r.group(1).strip()
-birinchi = re.search(r"###\s*(RASM|MAVZU):", matn)
+def bolim(nom):
+    """###NOM: dan keyingi matnni keyingi ### gacha oladi."""
+    b = re.search(rf"###\s*{nom}:\s*(.*?)(?=\n\s*###|\Z)", matn, re.S)
+    return b.group(1).strip() if b else ""
+
+
+qisqa = bolim("MAVZU") or f"{post_turi} – {mavzu}"
+rasm_matni = bolim("RASM") or mavzu
+javob_matni = bolim("JAVOB")
+yechim_matni = bolim("YECHIM")
+birinchi = re.search(r"###\s*(JAVOB|YECHIM|RASM|MAVZU):", matn)
 if birinchi:
     matn = matn[:birinchi.start()].strip()
-print("MAVZU:", mavzu, "| DARAJA:", daraja)
-print("POST MATNI:\n", matn)
+
+# Ehtiyot chorasi: postda yashirin javob qolgan bo'lsa – olib tashlaymiz
+for sp in re.findall(r"<tg-spoiler>(.*?)</tg-spoiler>", matn, re.S):
+    if not javob_matni:
+        javob_matni = sp.strip()
+matn = re.sub(r"<tg-spoiler>.*?(</tg-spoiler>|$)", "", matn, flags=re.S).strip()
+print("JAVOB:", javob_matni)
+print("YECHIM:", yechim_matni)
 
 # Yopilmay qolgan teglarni yopish
 for teg in ("tg-spoiler", "b"):
@@ -204,7 +215,8 @@ else:
 xabar_idlar = [j["result"]["message_id"] for j in javoblar if j and j.get("ok")]
 with open("bugun.json", "w", encoding="utf-8") as f:
     json.dump({"sana": now.strftime("%Y-%m-%d"), "xabar_idlar": xabar_idlar,
-               "post": matn, "e_lon_qilindi": False}, f, ensure_ascii=False, indent=1)
+               "post": matn, "javob": javob_matni, "yechim": yechim_matni,
+               "e_lon_qilindi": False}, f, ensure_ascii=False, indent=1)
 
 # 4. Tarixga yozib qo'yish
 with open(TARIX_FAYL, "a", encoding="utf-8") as f:

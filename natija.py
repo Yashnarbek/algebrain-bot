@@ -75,13 +75,15 @@ print(f"Topilgan izohlar soni: {len(izohlar)}")
 
 # 3. Claude izohlarni tekshiradi
 togrilar = []
-savol_bor = True
+savol_bor = bool(bugun.get("javob")) or "tg-spoiler" in bugun.get("post", "")
 if izohlar:
     prompt = f"""Quyida Telegram kanaldagi bugungi post va unga yozilgan izohlar berilgan.
-To'g'ri javob postdagi <tg-spoiler> ichida yozilgan.
 
 POST:
 {bugun['post']}
+
+TO'G'RI JAVOB: {bugun.get('javob') or "(postdagi <tg-spoiler> ichida)"}
+YECHIM: {bugun.get('yechim', '')}
 
 IZOHLAR (JSON):
 {json.dumps([{"id": i["id"], "matn": i["matn"]} for i in izohlar], ensure_ascii=False)}
@@ -100,7 +102,7 @@ Faqat JSON qaytar, boshqa hech narsa yozma:
     javob = "".join(b.get("text", "") for b in j["content"] if b.get("type") == "text")
     m = re.search(r"\{.*\}", javob, re.S)
     natija = json.loads(m.group(0)) if m else {"savol_bor": True, "togri_idlar": []}
-    savol_bor = natija.get("savol_bor", True)
+    savol_bor = natija.get("savol_bor", True) or bool(bugun.get("javob"))
     idlar = set(natija.get("togri_idlar", []))
     # Har bir odam bir marta, birinchi to'g'ri javobi vaqti bo'yicha
     korilgan = set()
@@ -114,6 +116,11 @@ Faqat JSON qaytar, boshqa hech narsa yozma:
 if not savol_bor:
     print("Bugungi postda savol yo'q – natija e'lon qilinmaydi.")
 else:
+    javob_qismi = ""
+    if bugun.get("javob"):
+        javob_qismi = f"✅ <b>To'g'ri javob:</b> {html.escape(bugun['javob'])}\n\n"
+        if bugun.get("yechim"):
+            javob_qismi += f"📝 <b>Yechim:</b>\n{html.escape(bugun['yechim'])}\n\n"
     if togrilar:
         qatorlar = []
         medallar = ["🥇", "🥈", "🥉"]
@@ -123,14 +130,13 @@ else:
             if i["username"]:
                 nom += f" (@{i['username']})"
             qatorlar.append(f"{belgi} {nom}")
-        e_lon = ("🏆 <b>Bugungi masalaga to'g'ri javob berganlar:</b>\n\n" + "\n".join(qatorlar) +
-                 f"\n\nJami: {len(togrilar)} kishi. Barakalla! 👏\n"
-                 "Ertaga yangi masala – tayyor turing! 💪\n\n"
-                 f"🧠 Algebrain | {CHANNEL}")
+        tabrik = ("🏆 <b>To'g'ri javob berganlar:</b>\n" + "\n".join(qatorlar) +
+                  f"\n\nJami: {len(togrilar)} kishi. Barakalla! 👏")
     else:
-        e_lon = ("🤔 <b>Bugungi masalaga hali hech kim to'g'ri javob bermadi.</b>\n\n"
-                 "To'g'ri javob – postdagi yashirin qismda. Ertaga omadingizni yana sinab ko'ring! 💪\n\n"
-                 f"🧠 Algebrain | {CHANNEL}")
+        tabrik = "🤔 Bugun hech kim to'g'ri javob bermadi. Ertaga omadingizni yana sinab ko'ring!"
+    e_lon = ("📢 <b>Bugungi masala natijalari</b>\n\n" + javob_qismi + tabrik +
+             "\n\nErtaga yangi masala – tayyor turing! 💪\n\n"
+             f"🧠 Algebrain | {CHANNEL}")
     post_json(f"{TG}/sendMessage", {"chat_id": CHANNEL, "text": e_lon, "parse_mode": "HTML"})
     print("Natijalar e'lon qilindi ✅")
 

@@ -1,10 +1,10 @@
 {
  "sana": "2026-11-30",
  "xabar_idlar": [
-  408
+  410
  ],
- "post": "🔍 Tenglamaning yechimlari orasidagi bitta munosabat butun tenglamani oshkor qilishi mumkin!\n\n<b>Masala:</b>\n\nx² − 9x + a = 0 kvadrat tenglamaning ildizlaridan biri ikkinchisidan roppa-rosa 2 marta katta.\n\na parametrning qiymatini toping.\n\nTenglamani odatdagidek yechishga shoshilmang. Avval ildizlar haqida o'ylab ko'ring, ular o'zaro qanday bog'langan? 😉\n\nBu masalani 7–8-sinf o'quvchilari ham yecha oladi. Kerak bo'lgani faqat mantiq va e'tibor.\n\nJavobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!\n\n🧠 Algebrain | @mathyuksalish",
- "javob": "a = 18",
- "yechim": "Ildizlardan kichigini t desak, kattasi 2t bo'ladi. Vyet teoremasiga ko'ra ildizlar yig'indisi 9 ga teng: t + 2t = 9, bundan t = 3. Demak, ildizlar 3 va 6. Ildizlar ko'paytmasi a ga teng: a = 3 · 6 = 18. Tekshirish: x² − 9x + 18 = 0 tenglamada 3² − 27 + 18 = 0 va 6² − 54 + 18 = 0, ikkalasi ham to'g'ri.",
- "e_lon_qilindi": true
+ "post": "Bugun miyangiz uchun 3 ta mashq tayyor! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\n8×8 shaxmat taxtasida tomonlari katak chiziqlari bo'ylab o'tgan barcha kvadratlar (1×1, 2×2, ..., 8×8) jami nechta?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSoat 3:30 ni ko'rsatganda soat mili va minut mili orasidagi kichik burchak necha gradus?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nm ning qanday eng kichik butun qiymatida x² − 6x + m = 0 tenglama haqiqiy ildizga ega bo'lmaydi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni \"men matematikada kuchliman\" deydigan do'stingizga yuboring – qani, u sizdan oldin yechib ko'rarmikan? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 204 2) 75 3) 10",
+ "yechimlar": "1) k×k kvadratlar soni (9−k)² ta. Yig'indi: 1²+2²+...+8² = 1+4+9+16+25+36+49+64 = 204.\n2) Soat mili: 3,5·30° = 105°, minut mili: 30·6° = 180°. Farq: 180° − 105° = 75°.\n3) Ildiz bo'lmasligi uchun D = 36 − 4m kichik 0 bo'lishi kerak, ya'ni m katta 9. Eng kichik butun m = 10.",
+ "e_lon_qilindi": false
 }

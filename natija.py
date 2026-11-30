@@ -31,6 +31,11 @@ if not os.path.exists("bugun.json"):
     raise SystemExit("bugun.json topilmadi – bugun post chiqmagan.")
 with open("bugun.json", encoding="utf-8") as f:
     bugun = json.load(f)
+import datetime
+bugungi_sana = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5))).strftime("%Y-%m-%d")
+if bugun.get("sana") != bugungi_sana:
+    print("Bugun hali post chiqmagan – natija e'lon qilinmaydi.")
+    raise SystemExit(0)
 if bugun.get("e_lon_qilindi"):
     print("Bugungi natijalar allaqachon e'lon qilingan.")
     raise SystemExit(0)
@@ -74,71 +79,89 @@ for x in xabarlar:
 print(f"Topilgan izohlar soni: {len(izohlar)}")
 
 # 3. Claude izohlarni tekshiradi
-togrilar = []
-savol_bor = bool(bugun.get("javob")) or "tg-spoiler" in bugun.get("post", "")
+ballar = {}  # odam -> {"ism", "username", "togri": set(), "vaqt"}
 if izohlar:
-    prompt = f"""Quyida Telegram kanaldagi bugungi post va unga yozilgan izohlar berilgan.
+    prompt = f"""Quyida Telegram kanaldagi bugungi post (3 ta savol) va unga yozilgan izohlar berilgan.
 
 POST:
 {bugun['post']}
 
-TO'G'RI JAVOB: {bugun.get('javob') or "(postdagi <tg-spoiler> ichida)"}
-YECHIM: {bugun.get('yechim', '')}
+TO'G'RI JAVOBLAR: {bugun.get('javoblar', '')}
+YECHIMLAR:
+{bugun.get('yechimlar', '')}
 
 IZOHLAR (JSON):
 {json.dumps([{"id": i["id"], "matn": i["matn"]} for i in izohlar], ensure_ascii=False)}
 
-Vazifa:
-1. Postda javob talab qiladigan masala/savol bormi – aniqla.
-2. Har bir izohni tekshir: unda to'g'ri yakuniy javob bormi? Javob boshqa ko'rinishda yozilgan bo'lsa ham
-   (masalan 4, "to'rt", "x=4") qiymati to'g'ri bo'lsa – to'g'ri hisobla. Faqat savol yoki gap bo'lsa – hisoblama.
+Vazifa: har bir izohda qaysi savollarga (1, 2, 3) TO'G'RI javob berilganini aniqla.
+- Javob boshqa ko'rinishda yozilgan bo'lsa ham (4, "to'rt", "x=4") qiymati to'g'ri bo'lsa – to'g'ri.
+- Izohda raqamlanmagan bitta javob bo'lsa, u qaysi savolning to'g'ri javobiga mos kelsa – o'shanga hisobla.
+- Faqat savol, gap yoki noto'g'ri javob – hisoblama.
 Faqat JSON qaytar, boshqa hech narsa yozma:
-{{"savol_bor": true/false, "togri_idlar": [0, 3, ...]}}"""
+{{"natijalar": [{{"id": 0, "togri": [1, 3]}}, {{"id": 1, "togri": []}}]}}"""
     j = post_json(
         "https://api.anthropic.com/v1/messages",
-        {"model": MODEL, "max_tokens": 1000, "messages": [{"role": "user", "content": prompt}]},
+        {"model": MODEL, "max_tokens": 4000, "messages": [{"role": "user", "content": prompt}]},
         {"x-api-key": API_KEY, "anthropic-version": "2023-06-01"},
     )
     javob = "".join(b.get("text", "") for b in j["content"] if b.get("type") == "text")
     m = re.search(r"\{.*\}", javob, re.S)
-    natija = json.loads(m.group(0)) if m else {"savol_bor": True, "togri_idlar": []}
-    savol_bor = natija.get("savol_bor", True) or bool(bugun.get("javob"))
-    idlar = set(natija.get("togri_idlar", []))
-    # Har bir odam bir marta, birinchi to'g'ri javobi vaqti bo'yicha
-    korilgan = set()
+    tekshiruv = json.loads(m.group(0)).get("natijalar", []) if m else []
+    togri_by_id = {t["id"]: {n for n in t.get("togri", []) if n in (1, 2, 3)} for t in tekshiruv}
+
+    # Bir odamning barcha izohlari birlashtiriladi
     for i in sorted(izohlar, key=lambda z: z["vaqt"]):
         kalit = i["username"] or i["ism"]
-        if i["id"] in idlar and kalit not in korilgan:
-            korilgan.add(kalit)
-            togrilar.append(i)
+        odam = ballar.setdefault(kalit, {"ism": i["ism"], "username": i["username"],
+                                         "togri": set(), "vaqt": i["vaqt"]})
+        odam["togri"] |= togri_by_id.get(i["id"], set())
+
+
+def royxat(odamlar, chegara=40):
+    qatorlar = []
+    for o in odamlar[:chegara]:
+        nom = html.escape(o["ism"])
+        if o["username"]:
+            nom += f" (@{o['username']})"
+        qatorlar.append(f"• {nom}")
+    if len(odamlar) > chegara:
+        qatorlar.append(f"• … va yana {len(odamlar) - chegara} kishi")
+    return "\n".join(qatorlar)
+
 
 # 4. Kanalga e'lon
-if not savol_bor:
-    print("Bugungi postda savol yo'q – natija e'lon qilinmaydi.")
+guruhlar = {3: [], 2: [], 1: []}
+for o in sorted(ballar.values(), key=lambda z: z["vaqt"]):
+    if len(o["togri"]) in guruhlar:
+        guruhlar[len(o["togri"])].append(o)
+
+qismlar = ["📢 <b>Bugungi 3 ta savol natijalari</b>"]
+if bugun.get("javoblar"):
+    qismlar.append(f"✅ <b>To'g'ri javoblar:</b> {html.escape(bugun['javoblar'])}")
+if bugun.get("yechimlar"):
+    qismlar.append(f"📝 <b>Yechimlar:</b>\n{html.escape(bugun['yechimlar'])}")
+
+sarlavhalar = {3: "🏆 <b>3/3 – hammasini topganlar:</b>",
+               2: "🥈 <b>2/3 topganlar:</b>",
+               1: "🥉 <b>1/3 topganlar:</b>"}
+bor = False
+for ball in (3, 2, 1):
+    if guruhlar[ball]:
+        bor = True
+        qismlar.append(sarlavhalar[ball] + "\n" + royxat(guruhlar[ball]))
+if bor:
+    qismlar.append("Barakalla! 👏 Ertaga yangi savollar – tayyor turing! 💪")
 else:
-    javob_qismi = ""
-    if bugun.get("javob"):
-        javob_qismi = f"✅ <b>To'g'ri javob:</b> {html.escape(bugun['javob'])}\n\n"
-        if bugun.get("yechim"):
-            javob_qismi += f"📝 <b>Yechim:</b>\n{html.escape(bugun['yechim'])}\n\n"
-    if togrilar:
-        qatorlar = []
-        medallar = ["🥇", "🥈", "🥉"]
-        for n, i in enumerate(togrilar):
-            belgi = medallar[n] if n < 3 else f"{n + 1}."
-            nom = html.escape(i["ism"])
-            if i["username"]:
-                nom += f" (@{i['username']})"
-            qatorlar.append(f"{belgi} {nom}")
-        tabrik = ("🏆 <b>To'g'ri javob berganlar:</b>\n" + "\n".join(qatorlar) +
-                  f"\n\nJami: {len(togrilar)} kishi. Barakalla! 👏")
-    else:
-        tabrik = "🤔 Bugun hech kim to'g'ri javob bermadi. Ertaga omadingizni yana sinab ko'ring!"
-    e_lon = ("📢 <b>Bugungi masala natijalari</b>\n\n" + javob_qismi + tabrik +
-             "\n\nErtaga yangi masala – tayyor turing! 💪\n\n"
-             f"🧠 Algebrain | {CHANNEL}")
+    qismlar.append("🤔 Bugun hech kim to'g'ri javob bermadi. Ertaga omadingizni sinab ko'ring! 💪")
+qismlar.append(f"🧠 Algebrain | {CHANNEL}")
+
+e_lon = "\n\n".join(qismlar)
+if len(e_lon) <= 4000:
     post_json(f"{TG}/sendMessage", {"chat_id": CHANNEL, "text": e_lon, "parse_mode": "HTML"})
-    print("Natijalar e'lon qilindi ✅")
+else:  # Telegram chegarasidan uzun – teglarsiz, qisqartirib yuboramiz
+    oddiy = html.unescape(re.sub(r"<[^>]+>", "", e_lon))
+    post_json(f"{TG}/sendMessage", {"chat_id": CHANNEL, "text": oddiy[:4000]})
+print("Natijalar e'lon qilindi ✅")
 
 bugun["e_lon_qilindi"] = True
 with open("bugun.json", "w", encoding="utf-8") as f:

@@ -3,3 +3,4 @@
 2026-11-29: Ikki arifmetik progressiyaning 100 dan kichik umumiy hadlarini topib, ularning yig'indisini hisoblash masalasi
 2026-11-29: x ni 2 − x ga almashtirib, ikki tenglama tuzish orqali f(x) topiladigan chiziqli funksional tenglama masalasi
 2026-11-29: 7 va 3 ning 2026-darajalari yig‘indisining oxirgi ikki raqamini 100 ga bo‘lingandagi qoldiq davriyligi orqali topish masalasi
+2026-11-30: Kvadrat tenglamaning bir ildizi ikkinchisidan ikki marta katta bo'lganda parametrni Vyet teoremasi orqali topish masalasi

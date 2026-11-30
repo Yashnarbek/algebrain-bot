@@ -6,5 +6,5 @@
  "post": "🔍 Tenglamaning yechimlari orasidagi bitta munosabat butun tenglamani oshkor qilishi mumkin!\n\n<b>Masala:</b>\n\nx² − 9x + a = 0 kvadrat tenglamaning ildizlaridan biri ikkinchisidan roppa-rosa 2 marta katta.\n\na parametrning qiymatini toping.\n\nTenglamani odatdagidek yechishga shoshilmang. Avval ildizlar haqida o'ylab ko'ring, ular o'zaro qanday bog'langan? 😉\n\nBu masalani 7–8-sinf o'quvchilari ham yecha oladi. Kerak bo'lgani faqat mantiq va e'tibor.\n\nJavobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!\n\n🧠 Algebrain | @mathyuksalish",
  "javob": "a = 18",
  "yechim": "Ildizlardan kichigini t desak, kattasi 2t bo'ladi. Vyet teoremasiga ko'ra ildizlar yig'indisi 9 ga teng: t + 2t = 9, bundan t = 3. Demak, ildizlar 3 va 6. Ildizlar ko'paytmasi a ga teng: a = 3 · 6 = 18. Tekshirish: x² − 9x + 18 = 0 tenglamada 3² − 27 + 18 = 0 va 6² − 54 + 18 = 0, ikkalasi ham to'g'ri.",
- "e_lon_qilindi": false
+ "e_lon_qilindi": true
 }

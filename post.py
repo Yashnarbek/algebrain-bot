@@ -11,86 +11,81 @@ API_KEY = os.environ["ANTHROPIC_API_KEY"]
 BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CHANNEL = os.environ["CHANNEL"]  # masalan: @algebrain
 MODEL = os.environ.get("MODEL") or "claude-sonnet-5-5"
-TARIX_FAYL = "tarix.txt"  # oldingi postlar ro'yxati (takrorlanmasligi uchun)
+TARIX_FAYL = "tarix.txt"  # oldingi savollar ro'yxati (takrorlanmasligi uchun)
 
 # Toshkent vaqti (UTC+5)
 now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5)))
+bugun_sana = now.strftime("%Y-%m-%d")
 
-# Hafta kuni bo'yicha post turi va har biri uchun mavzular banki
-KUNLAR = [
-    ("algebraik masala (javobi yashirin)",  # Dushanba
-     ["chiziqli tenglama", "tenglamalar sistemasi", "kvadrat tenglama", "Viyet teoremasi",
-      "qisqa ko'paytirish formulalari", "modulli tenglama", "daraja xossalari",
-      "kasr ifodalarni soddalashtirish", "parametrli tenglama", "tengsizlik"]),
-    ("'Miya mashqi' – mantiqiy jumboq (javobi yashirin)",  # Seshanba
-     ["rost-yolg'onchilar", "tortish va tarozi", "sonli ketma-ketlik qonuniyati", "gugurt cho'plari",
-      "yosh haqidagi jumboq", "soat va kalendar", "kombinatorika (nechta usul)", "Dirixle prinsipi",
-      "shaxmat taxtasi", "raqamli rebus"]),
-    ("tipik xato tahlili – o'quvchilar ko'p adashadigan joy va to'g'ri yechim",  # Chorshanba
-     ["(a+b)² ni a²+b² deb yozish", "manfiy sonni kvadratga ko'tarish", "kasrlarni qo'shish",
-      "qavs oldidagi minus", "tenglamani noma'lumga bo'lib yuborish", "foizni noto'g'ri hisoblash",
-      "ildiz ostidan chiqarish", "amallar tartibi", "tengsizlikni manfiy songa ko'paytirish",
-      "nolga bo'lish"]),
-    ("olimpiada uslubidagi masala (javobi yashirin)",  # Payshanba
-     ["bo'linish va qoldiqlar", "oxirgi raqamni topish", "juft-toqlik", "eng katta/eng kichik qiymat",
-      "raqamlar yig'indisi", "tub sonlar", "EKUB va EKUK", "invariant", "tenglama butun sonlarda",
-      "teskari yurish usuli"]),
-    ("tezkor hisoblash yoki algebraik lifehack (formulaning ma'nosi bilan)",  # Juma
-     ["11 ga ko'paytirish", "5 bilan tugagan sonni kvadratga ko'tarish", "100 ga yaqin sonlarni ko'paytirish",
-      "kvadratlar ayirmasi orqali hisoblash", "9 ga bo'linish belgisi", "foizlarni tez hisoblash",
-      "25 ga ko'paytirish", "ketma-ket sonlar yig'indisi (Gauss)", "kasrlarni tez taqqoslash",
-      "ikki xonali sonlarni ko'paytirish"]),
-    ("hayotdagi algebra (foiz, pul, tezlik, nisbat)",  # Shanba
-     ["chegirma va narx", "bank omonati foizi", "harakat masalasi", "ish unumdorligi",
-      "aralashma va eritma", "retsept va proporsiya", "telefon tarifi tanlash", "taksi narxi",
-      "sport natijalari statistikasi", "vaqt rejalashtirish"]),
-    ("haftalik challenge – biroz qiyinroq masala (javobi yashirin)",  # Yakshanba
-     ["simmetrik ifodalar", "funksional tenglama", "yig'indini hisoblash (teleskopik)",
-      "irratsional tenglama", "ikki noma'lumli butun sonli tenglama", "progressiya",
-      "eng katta qiymat (tengsizlik orqali)", "kombinatorika", "geometriya va algebra",
-      "qoldiqlar va daraja"]),
-]
-YORLIQLAR = ["Algebraik masala", "Miya mashqi", "Tipik xato", "Olimpiada masalasi",
-             "Tezkor hisoblash", "Hayotdagi algebra", "Haftalik challenge"]
-post_turi, mavzular = KUNLAR[now.weekday()]
-yorliq = YORLIQLAR[now.weekday()]
-mavzu = random.choice(mavzular)
-daraja = random.choice(["5–6-sinf", "7–8-sinf", "9–11-sinf"])
+# Bugun post allaqachon chiqqan bo'lsa – qayta chiqarmaymiz (qo'lda ishga tushirish bundan mustasno)
+if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and os.path.exists("bugun.json"):
+    with open("bugun.json", encoding="utf-8") as f:
+        if json.load(f).get("sana") == bugun_sana:
+            print("Bugungi post allaqachon chiqqan ✅")
+            raise SystemExit(0)
 
-# Oldingi postlar (oxirgi 40 tasi)
+# Mavzular banki – har kuni har bir savol uchun tasodifiy mavzu tanlanadi
+MANTIQ = ["rost-yolg'onchilar", "tarozi va tortish", "sonli ketma-ketlik qonuniyati", "gugurt cho'plari",
+          "yosh haqidagi jumboq", "soat va kalendar", "kombinatorika (nechta usul)", "Dirixle prinsipi",
+          "shaxmat taxtasi", "raqamli rebus", "daryodan o'tish", "qutilar va sharlar", "kim qayerda o'tiradi",
+          "sehrli kvadrat", "ko'rinmas hiyla (aldamchi savol)"]
+SINF_5_6 = ["kasrlar", "o'nli kasrlar", "foiz", "EKUB va EKUK", "bo'linish belgilari", "harakat masalasi",
+            "perimetr va yuza", "tenglama", "nisbat va proporsiya", "manfiy sonlar", "o'rta arifmetik",
+            "ish unumdorligi", "pul va narx masalasi", "burchaklar", "raqamlar bilan hiyla"]
+SINF_7_8 = ["chiziqli tenglama", "tenglamalar sistemasi", "qisqa ko'paytirish formulalari", "daraja xossalari",
+            "ko'phadlar", "chiziqli funksiya", "kvadrat ildiz", "kvadrat tenglama", "Pifagor teoremasi",
+            "uchburchak burchaklari", "modul", "tengsizlik", "foiz va aralashma", "o'xshash uchburchaklar",
+            "algebraik kasrlar"]
+mavzu1, mavzu2, mavzu3 = random.choice(MANTIQ), random.choice(SINF_5_6), random.choice(SINF_7_8)
+
+# Oldingi savollar (oxirgi 30 kun)
 tarix = []
 if os.path.exists(TARIX_FAYL):
     with open(TARIX_FAYL, encoding="utf-8") as f:
-        tarix = [q.strip() for q in f if q.strip()][-40:]
+        tarix = [q.strip() for q in f if q.strip()][-30:]
 tarix_matni = "\n".join(f"- {q}" for q in tarix) if tarix else "(hali yo'q)"
 
 PROMPT = f"""Sen tajribali matematika o'qituvchisi va "Algebrain" Telegram kanalining muallifisan.
 Kanal g'oyasi: algebra va mantiq orqali miyani charxlash – yodlash emas, fikrlash.
-Auditoriya: 5–11-sinf o'quvchilari, abituriyentlar, ota-onalar va o'qituvchilar.
 
-Bugungi sana: {now.strftime('%Y-%m-%d')}
-Bugungi post turi: {post_turi}
-Bugungi mavzu: {mavzu}
-Qiyinlik darajasi: {daraja}
+Bugungi sana: {bugun_sana}
+Bugun bitta postda 3 ta savol bo'ladi:
+1) Mantiqiy savol – mavzu: {mavzu1}
+2) 5–6-sinflar uchun savol – mavzu: {mavzu2}
+3) 7–8-sinflar uchun savol – mavzu: {mavzu3}
 
-Oldingi postlar (bularni va ularga o'xshash masalalarni TAKRORLAMA, yangi g'oya o'ylab top):
+Oldingi kunlardagi savollar (bularni va ularga o'xshashlarini TAKRORLAMA):
 {tarix_matni}
+
+Post tuzilishi:
+- Boshida qiziqtiruvchi bitta jumla va emoji.
+- Savollar shunday belgilansin:
+  🧩 <b>1. Mantiqiy savol</b>
+  📘 <b>2. 5–6-sinflar uchun</b>
+  📗 <b>3. 7–8-sinflar uchun</b>
+- Savollardan keyin: "✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ..." va "Natijalar – bugun kechqurun!"
+- Keyin ulashishga undovchi, o'quvchining g'ururini qitiqlovchi, chaqiruvchi 1–2 jumla. Har kuni yangicha yoz. Uslub namunalari:
+  "Bu savollarni matematika o'qiyotgan do'stingizga yuboring – qani, u ham yecha olarmikan? 😏"
+  "Sinfdoshingizga jo'nating. Qani, sizdan aqllimikan? 🤔"
+  "O'zingizni eng zo'r deb o'ylaysizmi? Do'stlaringizga yuborib, tekshirib ko'ring! 🔥"
+- Eng oxirgi qatorda: 🧠 Algebrain | {CHANNEL}
 
 Talablar:
 1. Faqat o'zbek tilida (lotin yozuvida), xatosiz yoz.
-2. Uzunligi: 80–150 so'z.
-3. Boshida qiziqtiruvchi bitta jumla va mos emoji bo'lsin.
-4. Masala yoki savol bo'lsa, postda JAVOB HAM, YECHIM HAM, ISHORA HAM BO'LMASIN – o'quvchilar o'zlari yechib, izohda javob yozishsin. Javob va yechim kechqurun alohida e'lon qilinadi.
-5. Hisoblarni ikki marta tekshir: javob 100% to'g'ri bo'lishi shart.
-6. Darajalarni x², x³ ko'rinishida yoz. LaTeX, ** va # belgilarini ishlatma. Qalin yozuv uchun faqat <b>...</b> ishlat. < va > belgilarini matematik belgi sifatida ishlatma, o'rniga "kichik", "katta" so'zlarini yoz.
-7. Oxirida chaqiriq ber (masalan: "Javobingizni izohlarda yozing 👇 To'g'ri javob va yechim – bugun kechqurun!").
-8. Post oxirgi qatori: 🧠 Algebrain | {CHANNEL}
-9. Postdan keyin (masala bo'lsa) ALOHIDA qatorda: ###JAVOB: <faqat yakuniy javob>
-   Keyingi qatorda: ###YECHIM: <3–6 qatorli qisqa, tushunarli yechim; teg ishlatma>
-   Masala bo'lmasa, bu ikki qatorni yozma.
-10. Keyin ALOHIDA qatorda: ###RASM: <rasmga yoziladigan asosiy matn – masala sharti yoki asosiy formula, 90 belgidan oshmasin, emoji va tegsiz, javobni oshkor qilmasin>
-11. Oxirida ALOHIDA qatorda: ###MAVZU: <bu post masalasining 10–15 so'zli qisqa tavsifi>
-12. Boshqa hech qanday izoh yoki kirish so'zi qo'shma."""
+2. Har bir savol qisqa va aniq (1–3 jumla), javobi bitta aniq son yoki so'z bo'lsin.
+3. Postda JAVOB HAM, YECHIM HAM, ISHORA HAM BO'LMASIN.
+4. Har bir savolni o'zing yechib, javobni ikki marta tekshir – 100% to'g'ri bo'lishi shart.
+5. Darajalarni x², x³ ko'rinishida yoz. LaTeX, ** va # belgilarini ishlatma. Qalin yozuv uchun faqat <b>...</b>.
+   < va > belgilarini matematik belgi sifatida ishlatma ("kichik", "katta" deb yoz).
+6. Postdan keyin, har biri ALOHIDA qatorda (bular kanalga chiqmaydi):
+###JAVOBLAR: 1) <javob> 2) <javob> 3) <javob>
+###YECHIMLAR:
+1) <1–3 qatorli qisqa yechim>
+2) <1–3 qatorli qisqa yechim>
+3) <1–3 qatorli qisqa yechim>
+###RASM: <rasmga yoziladigan qisqa chaqiruvchi jumla, 60 belgidan oshmasin, emoji va tegsiz, masalan: "Bugun 3 ta savol. Nechtasini yecha olasan?">
+###MAVZU: <3 ta savolning juda qisqa tavsifi, bitta qatorda>
+7. Boshqa hech qanday izoh yoki kirish so'zi qo'shma."""
 
 
 def post_json(url, payload, headers=None):
@@ -109,49 +104,44 @@ def post_json(url, payload, headers=None):
 # 1. Claude post yozadi
 javob = post_json(
     "https://api.anthropic.com/v1/messages",
-    {
-        "model": MODEL,
-        "max_tokens": 2500,
-        "messages": [{"role": "user", "content": PROMPT}],
-    },
+    {"model": MODEL, "max_tokens": 4000, "messages": [{"role": "user", "content": PROMPT}]},
     {"x-api-key": API_KEY, "anthropic-version": "2023-06-01"},
 )
 matn = "".join(b.get("text", "") for b in javob["content"] if b.get("type") == "text").strip()
 
-# Mavzu qatorini ajratib olish (kanalga chiqmaydi)
+
 def bolim(nom):
     """###NOM: dan keyingi matnni keyingi ### gacha oladi."""
     b = re.search(rf"###\s*{nom}:\s*(.*?)(?=\n\s*###|\Z)", matn, re.S)
     return b.group(1).strip() if b else ""
 
 
-qisqa = bolim("MAVZU") or f"{post_turi} – {mavzu}"
-rasm_matni = bolim("RASM") or mavzu
-javob_matni = bolim("JAVOB")
-yechim_matni = bolim("YECHIM")
-birinchi = re.search(r"###\s*(JAVOB|YECHIM|RASM|MAVZU):", matn)
+javoblar_matni = bolim("JAVOBLAR")
+yechimlar_matni = bolim("YECHIMLAR")
+rasm_matni = bolim("RASM") or "Bugun 3 ta savol. Nechtasini yecha olasan?"
+qisqa = bolim("MAVZU") or f"{mavzu1}; {mavzu2}; {mavzu3}"
+birinchi = re.search(r"###\s*(JAVOBLAR|YECHIMLAR|RASM|MAVZU):", matn)
 if birinchi:
     matn = matn[:birinchi.start()].strip()
 
 # Ehtiyot chorasi: postda yashirin javob qolgan bo'lsa – olib tashlaymiz
-for sp in re.findall(r"<tg-spoiler>(.*?)</tg-spoiler>", matn, re.S):
-    if not javob_matni:
-        javob_matni = sp.strip()
 matn = re.sub(r"<tg-spoiler>.*?(</tg-spoiler>|$)", "", matn, flags=re.S).strip()
-print("JAVOB:", javob_matni)
-print("YECHIM:", yechim_matni)
-
-# Yopilmay qolgan teglarni yopish
-for teg in ("tg-spoiler", "b"):
+for teg in ("b",):
     ochiq = matn.count(f"<{teg}>") - matn.count(f"</{teg}>")
     if ochiq > 0:
         matn += f"</{teg}>" * ochiq
+
+print("POST MATNI:\n", matn)
+print("JAVOBLAR:", javoblar_matni)
+print("YECHIMLAR:\n", yechimlar_matni)
+if not javoblar_matni:
+    print("⚠️ Diqqat: javoblar topilmadi – kechki natija to'liq bo'lmasligi mumkin.")
 
 # 2. Rasm yasash
 rasm = None
 try:
     import rasm as rasm_modul
-    rasm = rasm_modul.yasash(rasm_matni, yorliq, CHANNEL, now.weekday())
+    rasm = rasm_modul.yasash(rasm_matni, "Kunlik 3 savol", CHANNEL, now.weekday())
 except Exception as e:
     print("Rasm yasalmadi, faqat matn yuboriladi:", e)
 
@@ -189,37 +179,36 @@ def matn_yuborish(t):
         if "parse entities" not in str(e):
             raise
         print("HTML bilan yuborilmadi, oddiy matn sifatida yuborilmoqda:", e)
-        return post_json(tg_url, {"chat_id": CHANNEL, "text": re.sub(r"</?(b|i|u|tg-spoiler)>", "", t)})
+        return post_json(tg_url, {"chat_id": CHANNEL, "text": re.sub(r"</?(b|i|u)>", "", t)})
 
 
 # 3. Kanalga joylash
-javoblar = []
+natijalar = []
 korinadigan_uzunlik = len(re.sub(r"<[^>]+>", "", matn))
 if rasm and korinadigan_uzunlik <= 1000:
     # Rasm + matn bitta postda (izoh sifatida)
     try:
-        javoblar.append(rasm_yuborish(rasm, matn))
+        natijalar.append(rasm_yuborish(rasm, matn))
     except SystemExit as e:
         if "parse entities" not in str(e):
             raise
-        print("HTML bilan yuborilmadi, oddiy matn sifatida yuborilmoqda:", e)
-        javoblar.append(rasm_yuborish(rasm, re.sub(r"</?(b|i|u|tg-spoiler)>", "", matn), html=False))
+        natijalar.append(rasm_yuborish(rasm, re.sub(r"</?(b|i|u)>", "", matn), html=False))
 elif rasm:
     # Matn uzun – avval rasm, keyin matn
-    javoblar.append(rasm_yuborish(rasm))
-    javoblar.append(matn_yuborish(matn))
+    natijalar.append(rasm_yuborish(rasm))
+    natijalar.append(matn_yuborish(matn))
 else:
-    javoblar.append(matn_yuborish(matn))
+    natijalar.append(matn_yuborish(matn))
 
 # Kechki natijalar uchun bugungi post ma'lumotini saqlash
-xabar_idlar = [j["result"]["message_id"] for j in javoblar if j and j.get("ok")]
+xabar_idlar = [j["result"]["message_id"] for j in natijalar if j and j.get("ok")]
 with open("bugun.json", "w", encoding="utf-8") as f:
-    json.dump({"sana": now.strftime("%Y-%m-%d"), "xabar_idlar": xabar_idlar,
-               "post": matn, "javob": javob_matni, "yechim": yechim_matni,
+    json.dump({"sana": bugun_sana, "xabar_idlar": xabar_idlar, "post": matn,
+               "javoblar": javoblar_matni, "yechimlar": yechimlar_matni,
                "e_lon_qilindi": False}, f, ensure_ascii=False, indent=1)
 
 # 4. Tarixga yozib qo'yish
 with open(TARIX_FAYL, "a", encoding="utf-8") as f:
-    f.write(f"{now.strftime('%Y-%m-%d')}: {qisqa}\n")
+    f.write(f"{bugun_sana}: {qisqa}\n")
 
 print("Post kanalga joylandi ✅")

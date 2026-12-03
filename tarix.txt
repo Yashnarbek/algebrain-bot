@@ -7,3 +7,4 @@
 2026-11-30: Shaxmat taxtasidagi kvadratlar, soat burchagi, diskriminant va ildizsiz kvadrat tenglama
 2026-12-01: Gugurt o'yini (oxirgisi yutqazadi), raqamlari almashtirilgan son yig'indisi, x³ + y³ formulasi
 2026-12-02: Tarozi va toshlar, 11 ga bo'linish belgisi, chiziqli funksiya koeffitsiyentlari
+2026-12-03: 3×3 sehrli kvadrat, o'rta arifmetik, eritmalar aralashmasi

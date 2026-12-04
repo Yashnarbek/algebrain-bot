@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-03",
+ "sana": "2026-12-04",
  "xabar_idlar": [
-  416
+  418
  ],
- "post": "Bugun miyangizni 3 ta savol bilan charxlaymiz! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\n3×3 sehrli kvadratda har bir satr, har bir ustun va ikkala diagonal bo'yicha yig'indi bir xil. Yuqori qatorda 17 va 3 turibdi, o'rta qatorning birinchi katagida 7 bor, qolgan kataklar noma'lum. O'ng pastki katakda qaysi son turibdi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\n5 ta sonning o'rta arifmetigi 14 ga teng. Ularga yana bitta son qo'shilgach, o'rta arifmetik 15 ga teng bo'ldi. Qo'shilgan son nechiga teng?\n\n📗 <b>3. 7–8-sinflar uchun</b>\n30% li 400 g sirka eritmasiga 10% li sirka eritmasidan necha gramm qo'shilsa, 20% li eritma hosil bo'ladi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va ko'ring: u sizdan tezroq yecha oladimi? Yo'q desangiz, isbotlang! 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 5 2) 20 3) 400",
- "yechimlar": "1) Markaziy son m bo'lsin, sehrli yig'indi 3m. Yuqori o'ng katak 3m − 20, chap pastki katak 3m − 24. Ikkinchi diagonal: (3m − 20) + m + (3m − 24) = 3m, bundan m = 11. O'ng pastki katak 2m − 17 = 22 − 17 = 5.\n2) Dastlabki yig'indi 5 · 14 = 70, yangi yig'indi 6 · 15 = 90. Qo'shilgan son 90 − 70 = 20.\n3) Sof sirka: 0,3 · 400 + 0,1x = 0,2 · (400 + x). Bundan 120 + 0,1x = 80 + 0,2x, ya'ni 0,1x = 40 va x = 400 g.",
- "e_lon_qilindi": true
+ "post": "Bugungi 3 ta savoldan kamida bittasi sizni o'ylantirib qo'yadi! 🤔\n\n🧩 <b>1. Mantiqiy savol</b>\nKetma-ketlik: 2, 3, 5, 9, 17, 33, ... Shu ketma-ketlikning 10-hadini toping.\n\n📘 <b>2. 5–6-sinflar uchun</b>\nUsta ishni 6 kunda, shogirdi esa 12 kunda bajaradi. Ikkalasi birga 2 kun ishlagach, qolgan ishni shogird yolg'iz o'zi necha kunda tugatadi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nRombning diagonallari 16 sm va 30 sm. Rombning perimetri necha santimetr?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nHamma savolni yecha olaman deb o'ylaysizmi? Do'stingizga yuboring, ko'ramiz, kim tezroq topar ekan! 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 513 2) 6 3) 68",
+ "yechimlar": "1) Hadlar 2⁰+1, 2¹+1, 2²+1, 2³+1, 2⁴+1, 2⁵+1 ko'rinishida, ya'ni n-had 2^(n−1)+1. 10-had: 2⁹+1 = 512+1 = 513.\n2) Birgalikda bir kunda 1/6 + 1/12 = 1/4 ish bajariladi, 2 kunda 1/2 ish. Qolgan 1/2 ishni shogird 12 · 1/2 = 6 kunda tugatadi.\n3) Romb diagonallari kesishib, to'g'ri burchak hosil qiladi va teng ikkiga bo'linadi: yarmilari 8 va 15. Tomon = √(8² + 15²) = √289 = 17 sm. Perimetr = 4 · 17 = 68 sm.",
+ "e_lon_qilindi": false
 }

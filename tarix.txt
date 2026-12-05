@@ -9,3 +9,4 @@
 2026-12-02: Tarozi va toshlar, 11 ga bo'linish belgisi, chiziqli funksiya koeffitsiyentlari
 2026-12-03: 3×3 sehrli kvadrat, o'rta arifmetik, eritmalar aralashmasi
 2026-12-04: Ketma-ketlik qonuniyati, usta va shogird ish unumdorligi, romb diagonallari va Pifagor teoremasi
+2026-12-05: Gugurt cho'plaridan kvadratlar, daftar va ruchka narxi, modulli tenglama

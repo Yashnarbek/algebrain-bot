@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-04",
+ "sana": "2026-12-05",
  "xabar_idlar": [
-  418
+  438
  ],
- "post": "Bugungi 3 ta savoldan kamida bittasi sizni o'ylantirib qo'yadi! 🤔\n\n🧩 <b>1. Mantiqiy savol</b>\nKetma-ketlik: 2, 3, 5, 9, 17, 33, ... Shu ketma-ketlikning 10-hadini toping.\n\n📘 <b>2. 5–6-sinflar uchun</b>\nUsta ishni 6 kunda, shogirdi esa 12 kunda bajaradi. Ikkalasi birga 2 kun ishlagach, qolgan ishni shogird yolg'iz o'zi necha kunda tugatadi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nRombning diagonallari 16 sm va 30 sm. Rombning perimetri necha santimetr?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nHamma savolni yecha olaman deb o'ylaysizmi? Do'stingizga yuboring, ko'ramiz, kim tezroq topar ekan! 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 513 2) 6 3) 68",
- "yechimlar": "1) Hadlar 2⁰+1, 2¹+1, 2²+1, 2³+1, 2⁴+1, 2⁵+1 ko'rinishida, ya'ni n-had 2^(n−1)+1. 10-had: 2⁹+1 = 512+1 = 513.\n2) Birgalikda bir kunda 1/6 + 1/12 = 1/4 ish bajariladi, 2 kunda 1/2 ish. Qolgan 1/2 ishni shogird 12 · 1/2 = 6 kunda tugatadi.\n3) Romb diagonallari kesishib, to'g'ri burchak hosil qiladi va teng ikkiga bo'linadi: yarmilari 8 va 15. Tomon = √(8² + 15²) = √289 = 17 sm. Perimetr = 4 · 17 = 68 sm.",
+ "post": "Bugun miyangiz uchun 3 ta toza mashq bor! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nGugurt cho'plaridan 2×2 katakli katta kvadrat yasalgan: jami 12 ta cho'p, 5 ta kvadrat (4 ta kichik va 1 ta katta). Kamida nechta cho'pni olib tashlasak, birorta ham kvadrat qolmaydi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\n3 ta daftar va 2 ta ruchka 19 000 so'm turadi, 2 ta daftar va 3 ta ruchka esa 21 000 so'm. Bitta ruchka necha so'm turadi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\n|x − 3| + |x + 5| = 12 tenglamaning barcha ildizlari yig'indisini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nSinfdoshingizga yuboring va ayting: \"Buni men yechdim, sen-chi?\" 😎 Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 🏆\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 3 2) 5000 so'm 3) -2",
+ "yechimlar": "1) Har bir ichki cho'p ko'pi bilan 2 ta kichik kvadratga tegishli. 4 ta kichik kvadratni 2 ta cho'p bilan yopish uchun ikkalasi ichki bo'lishi kerak, lekin u holda katta kvadrat qoladi. Demak, 2 ta yetmaydi, 3 ta yetadi (masalan, yuqori va pastki o'rta cho'plar hamda bitta chekka cho'p).\n2) Tenglamalarni qo'shsak: 5 daftar + 5 ruchka = 40 000, demak daftar + ruchka = 8000. Birinchidan: 3 daftar + 2 ruchka = 19 000, ya'ni 2·8000 + daftar = 19 000, daftar = 3000, ruchka = 5000.\n3) x katta yoki teng 3 bo'lsa: 2x + 2 = 12, x = 5. x kichik yoki teng −5 bo'lsa: −2x − 2 = 12, x = −7. Oraliqda chap tomon doim 8, ildiz yo'q. Yig'indi: 5 + (−7) = −2.",
  "e_lon_qilindi": false
 }

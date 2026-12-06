@@ -10,3 +10,4 @@
 2026-12-03: 3×3 sehrli kvadrat, o'rta arifmetik, eritmalar aralashmasi
 2026-12-04: Ketma-ketlik qonuniyati, usta va shogird ish unumdorligi, romb diagonallari va Pifagor teoremasi
 2026-12-05: Gugurt cho'plaridan kvadratlar, daftar va ruchka narxi, modulli tenglama
+2026-12-06: Harfli rebus AA+BB+CC=ABC, 4 ga bo'linuvchi eng katta son, chiziqli funksiya va uchburchak yuzi

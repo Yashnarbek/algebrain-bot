@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-05",
+ "sana": "2026-12-06",
  "xabar_idlar": [
-  438
+  439
  ],
- "post": "Bugun miyangiz uchun 3 ta toza mashq bor! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nGugurt cho'plaridan 2×2 katakli katta kvadrat yasalgan: jami 12 ta cho'p, 5 ta kvadrat (4 ta kichik va 1 ta katta). Kamida nechta cho'pni olib tashlasak, birorta ham kvadrat qolmaydi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\n3 ta daftar va 2 ta ruchka 19 000 so'm turadi, 2 ta daftar va 3 ta ruchka esa 21 000 so'm. Bitta ruchka necha so'm turadi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\n|x − 3| + |x + 5| = 12 tenglamaning barcha ildizlari yig'indisini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nSinfdoshingizga yuboring va ayting: \"Buni men yechdim, sen-chi?\" 😎 Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 🏆\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 3 2) 5000 so'm 3) -2",
- "yechimlar": "1) Har bir ichki cho'p ko'pi bilan 2 ta kichik kvadratga tegishli. 4 ta kichik kvadratni 2 ta cho'p bilan yopish uchun ikkalasi ichki bo'lishi kerak, lekin u holda katta kvadrat qoladi. Demak, 2 ta yetmaydi, 3 ta yetadi (masalan, yuqori va pastki o'rta cho'plar hamda bitta chekka cho'p).\n2) Tenglamalarni qo'shsak: 5 daftar + 5 ruchka = 40 000, demak daftar + ruchka = 8000. Birinchidan: 3 daftar + 2 ruchka = 19 000, ya'ni 2·8000 + daftar = 19 000, daftar = 3000, ruchka = 5000.\n3) x katta yoki teng 3 bo'lsa: 2x + 2 = 12, x = 5. x kichik yoki teng −5 bo'lsa: −2x − 2 = 12, x = −7. Oraliqda chap tomon doim 8, ildiz yo'q. Yig'indi: 5 + (−7) = −2.",
+ "post": "📐 Bugun miyangiz uchun 3 ta toza mashq bor – tayyormisiz?\n\n🧩 <b>1. Mantiqiy savol</b>\nRebusda bir xil harf bir xil raqamni, har xil harflar har xil raqamlarni bildiradi: AA + BB + CC = ABC. ABC uch xonali sonini toping.\n\n📘 <b>2. 5–6-sinflar uchun</b>\n1, 2, 3, 4, 5 raqamlarining har biridan bir martadan foydalanib, 4 ga bo'linadigan eng katta besh xonali son tuzing. Bu qanday son?\n\n📗 <b>3. 7–8-sinflar uchun</b>\ny = 2x + 6 funksiyaning grafigi koordinata o'qlari bilan uchburchak hosil qiladi. Shu uchburchakning yuzini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuborib, uni sinab ko'ring: bu savollarni sizdan tez yecha oladimi? 😎 Yoki aksincha, siz undan ustunmisiz? 🚀\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 198 2) 54312 3) 9",
+ "yechimlar": "1) 11A + 11B + 11C = 100A + 10B + C, bundan B + 10C = 89A. B + 10C 99 dan oshmaydi, shuning uchun A = 1, B + 10C = 89, ya'ni C = 8, B = 9. Tekshiruv: 11 + 99 + 88 = 198.\n2) 4 ga bo'linish oxirgi ikki raqamga bog'liq. Ular 12, 24, 32 yoki 52 bo'lishi mumkin. Bu holatlarda eng katta sonlar: 54312, 53124, 54132, 43152. Eng kattasi 54312, va 54312 : 4 = 13578.\n3) Oy o'qi bilan kesishish: x = 0 da y = 6. Ox o'qi bilan kesishish: y = 0 da x = −3. Uchburchak to'g'ri burchakli, katetlari 3 va 6, yuzi = 3 · 6 : 2 = 9.",
  "e_lon_qilindi": false
 }

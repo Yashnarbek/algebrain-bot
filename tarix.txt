@@ -12,3 +12,4 @@
 2026-12-05: Gugurt cho'plaridan kvadratlar, daftar va ruchka narxi, modulli tenglama
 2026-12-06: Harfli rebus AA+BB+CC=ABC, 4 ga bo'linuvchi eng katta son, chiziqli funksiya va uchburchak yuzi
 2026-12-07: Yosh haqida jumboq, test ballarining o'rta arifmetigi, kasrli chiziqli tenglama
+2026-12-08: Tanga tortish (28 ta tanga), piyoda va velosipedchi, bissektrisalar orasidagi burchak

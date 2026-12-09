@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-08",
+ "sana": "2026-12-09",
  "xabar_idlar": [
-  441
+  442
  ],
- "post": "Bugun miyangizni 3 ta savol bilan charxlaymiz! 🚀\n\n🧩 <b>1. Mantiqiy savol</b>\nTashqi ko'rinishi bir xil 28 ta tangadan bittasi boshqalaridan yengil. Ikki pallali tarozida (toshsiz) yengil tangani har qanday holatda ham aniq topish uchun eng kamida nechta tortish kerak?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nPiyoda soat 8:00 da soatiga 4 km tezlik bilan yo'lga chiqdi. 2 soatdan keyin uning orqasidan shu yo'l bilan velosipedchi soatiga 12 km tezlikda yo'lga chiqdi. Velosipedchi yo'lga chiqqandan necha soat o'tgach piyodani quvib yetadi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nABC uchburchakda A burchak 50° ga teng. B va C burchaklarning bissektrisalari O nuqtada kesishadi. BOC burchak necha gradusga teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingiz \"matematikani yaxshi bilaman\" deydimi? Savollarni unga yuboring – ko'rайlik, u sizdan tezroq yecharmikan! 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 4 2) 1 3) 115",
- "yechimlar": "1) Har bir tortishda 3 xil natija bo'ladi, shuning uchun 3 ta tortish bilan ko'pi bilan 3³ = 27 ta tangadan yengilini topish mumkin. 28 ta uchun bu yetmaydi, 4 ta tortish esa yetadi.\n2) Velosipedchi chiqqanda piyoda 4 · 2 = 8 km oldinda. Yaqinlashish tezligi 12 − 4 = 8 km/soat, demak 8 : 8 = 1 soat.\n3) B + C = 180° − 50° = 130°. △BOC da burchaklar yig'indisi: BOC = 180° − (B + C) : 2 = 180° − 65° = 115°.",
+ "post": "🌙 Bugungi uchta savol miyangizni qizdirib qo'yadi!\n\n🧩 <b>1. Mantiqiy savol</b>\nQaysidir oyda aynan uchta yakshanba juft sanaga to'g'ri kelgan. Shu oyning 20-kuni haftaning qaysi kuniga to'g'ri keladi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nBo'sh hovuzni birinchi quvur 4 soatda to'ldiradi. To'la hovuzni ikkinchi quvur 12 soatda bo'shatadi. Bo'sh hovuzda ikkala quvur bir vaqtda ochilsa, hovuz necha soatda to'ladi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\ny = kx + b funksiyaning grafigi A(2; 1) va B(5; 7) nuqtalardan o'tadi. Shu funksiyaning x = 10 dagi qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nSinfdoshingiz \"men matematikadan zo'rman\" deb maqtanadimi? Shu savollarni unga yuboring, qani, isbotlab ko'rsin! 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) payshanba 2) 6 3) 17",
+ "yechimlar": "1) Yakshanba sanalari 7 ga farq qiladi, shuning uchun juft va toq sanalar navbatma-navbat keladi. Uchta juft sana bo'lishi uchun oyda 5 ta yakshanba bo'lib, birinchisi juft bo'lishi kerak: d, d+14, d+28. Bundan d = 2 chiqadi, ya'ni yakshanbalar 2, 9, 16, 23, 30. 16-sana yakshanba bo'lsa, 20-sana payshanba.\n2) 1 soatda birinchi quvur hovuzning 1/4 qismini to'ldiradi, ikkinchisi 1/12 qismini bo'shatadi. Birgalikda 1/4 − 1/12 = 1/6 qism to'ladi, demak hovuz 6 soatda to'ladi.\n3) k = (7 − 1)/(5 − 2) = 2. 1 = 2·2 + b dan b = −3. Demak y = 2x − 3 va y(10) = 20 − 3 = 17.",
  "e_lon_qilindi": false
 }

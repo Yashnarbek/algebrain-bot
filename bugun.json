@@ -1,10 +1,11 @@
 {
- "sana": "2026-12-09",
+ "sana": "2026-12-10",
  "xabar_idlar": [
-  442
+  443,
+  444
  ],
- "post": "🌙 Bugungi uchta savol miyangizni qizdirib qo'yadi!\n\n🧩 <b>1. Mantiqiy savol</b>\nQaysidir oyda aynan uchta yakshanba juft sanaga to'g'ri kelgan. Shu oyning 20-kuni haftaning qaysi kuniga to'g'ri keladi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nBo'sh hovuzni birinchi quvur 4 soatda to'ldiradi. To'la hovuzni ikkinchi quvur 12 soatda bo'shatadi. Bo'sh hovuzda ikkala quvur bir vaqtda ochilsa, hovuz necha soatda to'ladi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\ny = kx + b funksiyaning grafigi A(2; 1) va B(5; 7) nuqtalardan o'tadi. Shu funksiyaning x = 10 dagi qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nSinfdoshingiz \"men matematikadan zo'rman\" deb maqtanadimi? Shu savollarni unga yuboring, qani, isbotlab ko'rsin! 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) payshanba 2) 6 3) 17",
- "yechimlar": "1) Yakshanba sanalari 7 ga farq qiladi, shuning uchun juft va toq sanalar navbatma-navbat keladi. Uchta juft sana bo'lishi uchun oyda 5 ta yakshanba bo'lib, birinchisi juft bo'lishi kerak: d, d+14, d+28. Bundan d = 2 chiqadi, ya'ni yakshanbalar 2, 9, 16, 23, 30. 16-sana yakshanba bo'lsa, 20-sana payshanba.\n2) 1 soatda birinchi quvur hovuzning 1/4 qismini to'ldiradi, ikkinchisi 1/12 qismini bo'shatadi. Birgalikda 1/4 − 1/12 = 1/6 qism to'ladi, demak hovuz 6 soatda to'ladi.\n3) k = (7 − 1)/(5 − 2) = 2. 1 = 2·2 + b dan b = −3. Demak y = 2x − 3 va y(10) = 20 − 3 = 17.",
+ "post": "🔥 Bugungi uchta savol miyangizni qizdirib yuboradi!\n\n🧩 <b>1. Mantiqiy savol</b>\nTo'rt do'st – Aziz, Bobur, Dilshod va Sardor – skameykada bir qatorda o'tiribdi (o'rinlar chapdan o'ngga 1 dan 4 gacha raqamlangan). Aziz chetda o'tirmaydi. Bobur Dilshodning aynan chap yonida o'tiradi. Sardor Dilshoddan chaproqda o'tiradi. Chapdan uchinchi o'rinda kim o'tiradi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nBir ishni birinchi ishchi yolg'iz o'zi 10 kunda, ikkinchisi 15 kunda bajaradi. Ular avval 3 kun birga ishladi. Qolgan ishni birinchi ishchi yolg'iz o'zi necha kunda tugatadi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nUzunligi 25 m bo'lgan narvon devorga tiralgan, uning pastki uchi devordan 7 m uzoqda turibdi. Narvonning yuqori uchi devor bo'ylab 4 m pastga sirg'alib tushdi. Narvonning pastki uchi devordan necha metr uzoqlashdi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring va ayting: \"Yecha olsang, sen eng zo'rsan!\" Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) Bobur 2) 5 3) 8",
+ "yechimlar": "1) Aziz 2- yoki 3-o'rinda. Bobur–Dilshod juftligi (2,3)-o'rinda bo'lsa Azizga joy qolmaydi. Juftlik (1,2)-o'rinda bo'lsa Sardor o'ngda qoladi, bu shartga zid. Demak, Sardor 1-, Aziz 2-, Bobur 3-, Dilshod 4-o'rinda. Javob: Bobur.\n2) Birga bir kunda 1/10 + 1/15 = 1/6 ish bajaradi, 3 kunda 1/2 ish. Qolgan 1/2 ishni birinchi ishchi (1/2) : (1/10) = 5 kunda tugatadi.\n3) Dastlab devor balandligi 24 m (7² + 24² = 25²). Yuqori uch 4 m tushgach balandlik 20 m, pastki masofa √(25² − 20²) = 15 m. Uzoqlashish 15 − 7 = 8 m.",
  "e_lon_qilindi": false
 }

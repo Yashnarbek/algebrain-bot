@@ -15,3 +15,4 @@
 2026-12-08: Tanga tortish (28 ta tanga), piyoda va velosipedchi, bissektrisalar orasidagi burchak
 2026-12-09: Oy sanalari va haftа kunlari, hovuz va ikki quvur, ikki nuqtadan o'tuvchi to'g'ri chiziq
 2026-12-10: O'rindiqda o'tirish mantig'i, ikki ishchining ish unumdorligi, narvon va Pifagor teoremasi
+2026-12-11: Noto'g'ri yurgan soat, suv osti kemasi (manfiy sonlar), tengsizliklar sistemasining butun yechimlari

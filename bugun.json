@@ -1,11 +1,10 @@
 {
- "sana": "2026-12-10",
+ "sana": "2026-12-11",
  "xabar_idlar": [
-  443,
-  444
+  461
  ],
- "post": "🔥 Bugungi uchta savol miyangizni qizdirib yuboradi!\n\n🧩 <b>1. Mantiqiy savol</b>\nTo'rt do'st – Aziz, Bobur, Dilshod va Sardor – skameykada bir qatorda o'tiribdi (o'rinlar chapdan o'ngga 1 dan 4 gacha raqamlangan). Aziz chetda o'tirmaydi. Bobur Dilshodning aynan chap yonida o'tiradi. Sardor Dilshoddan chaproqda o'tiradi. Chapdan uchinchi o'rinda kim o'tiradi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nBir ishni birinchi ishchi yolg'iz o'zi 10 kunda, ikkinchisi 15 kunda bajaradi. Ular avval 3 kun birga ishladi. Qolgan ishni birinchi ishchi yolg'iz o'zi necha kunda tugatadi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nUzunligi 25 m bo'lgan narvon devorga tiralgan, uning pastki uchi devordan 7 m uzoqda turibdi. Narvonning yuqori uchi devor bo'ylab 4 m pastga sirg'alib tushdi. Narvonning pastki uchi devordan necha metr uzoqlashdi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring va ayting: \"Yecha olsang, sen eng zo'rsan!\" Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) Bobur 2) 5 3) 8",
- "yechimlar": "1) Aziz 2- yoki 3-o'rinda. Bobur–Dilshod juftligi (2,3)-o'rinda bo'lsa Azizga joy qolmaydi. Juftlik (1,2)-o'rinda bo'lsa Sardor o'ngda qoladi, bu shartga zid. Demak, Sardor 1-, Aziz 2-, Bobur 3-, Dilshod 4-o'rinda. Javob: Bobur.\n2) Birga bir kunda 1/10 + 1/15 = 1/6 ish bajaradi, 3 kunda 1/2 ish. Qolgan 1/2 ishni birinchi ishchi (1/2) : (1/10) = 5 kunda tugatadi.\n3) Dastlab devor balandligi 24 m (7² + 24² = 25²). Yuqori uch 4 m tushgach balandlik 20 m, pastki masofa √(25² − 20²) = 15 m. Uzoqlashish 15 − 7 = 8 m.",
+ "post": "Bugun miyangiz uchun uchta mashq tayyor! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nSoat ertalab 8:00 da to'g'ri qo'yildi, lekin u har bir haqiqiy soatda 5 daqiqa orqada qoladi. Soat 19:00 ni ko'rsatganda, haqiqiy vaqt nechchi bo'ladi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSuv osti kemasi dengiz sathidan 45 metr pastda turibdi. U avval 18 metr yuqoriga ko'tarildi, so'ng 30 metr pastga tushdi. Endi u dengiz sathiga nisbatan qanday balandlikda (metrda)?\n\n📗 <b>3. 7–8-sinflar uchun</b>\n2x + 1 katta −5 va 3x − 4 kichik yoki teng 11 tengsizliklar sistemasining nechta butun yechimi bor?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va ayting: \"Uchalasini ham yecha olasanmi?\" Qani, kim birinchi bo'larkin? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 20:00 2) −57 3) 8",
+ "yechimlar": "1) Soat 8:00 dan 19:00 gacha 11 soat = 660 daqiqa ko'rsatdi. Haqiqiy 60 daqiqada soat 55 daqiqa yuradi, demak haqiqiy vaqt 660 : 55 · 60 = 720 daqiqa = 12 soat. Javob: 8:00 + 12 soat = 20:00.\n2) Dastlabki holat −45 m. Ko'tarilish: −45 + 18 = −27. Pastga tushish: −27 − 30 = −57 m.\n3) 2x + 1 katta −5 dan x katta −3; 3x − 4 kichik yoki teng 11 dan x kichik yoki teng 5. Butun yechimlar: −2, −1, 0, 1, 2, 3, 4, 5 – jami 8 ta.",
  "e_lon_qilindi": false
 }

@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-11",
+ "sana": "2026-12-12",
  "xabar_idlar": [
-  461
+  462
  ],
- "post": "Bugun miyangiz uchun uchta mashq tayyor! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nSoat ertalab 8:00 da to'g'ri qo'yildi, lekin u har bir haqiqiy soatda 5 daqiqa orqada qoladi. Soat 19:00 ni ko'rsatganda, haqiqiy vaqt nechchi bo'ladi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSuv osti kemasi dengiz sathidan 45 metr pastda turibdi. U avval 18 metr yuqoriga ko'tarildi, so'ng 30 metr pastga tushdi. Endi u dengiz sathiga nisbatan qanday balandlikda (metrda)?\n\n📗 <b>3. 7–8-sinflar uchun</b>\n2x + 1 katta −5 va 3x − 4 kichik yoki teng 11 tengsizliklar sistemasining nechta butun yechimi bor?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va ayting: \"Uchalasini ham yecha olasanmi?\" Qani, kim birinchi bo'larkin? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 20:00 2) −57 3) 8",
- "yechimlar": "1) Soat 8:00 dan 19:00 gacha 11 soat = 660 daqiqa ko'rsatdi. Haqiqiy 60 daqiqada soat 55 daqiqa yuradi, demak haqiqiy vaqt 660 : 55 · 60 = 720 daqiqa = 12 soat. Javob: 8:00 + 12 soat = 20:00.\n2) Dastlabki holat −45 m. Ko'tarilish: −45 + 18 = −27. Pastga tushish: −27 − 30 = −57 m.\n3) 2x + 1 katta −5 dan x katta −3; 3x − 4 kichik yoki teng 11 dan x kichik yoki teng 5. Butun yechimlar: −2, −1, 0, 1, 2, 3, 4, 5 – jami 8 ta.",
+ "post": "🔍 Bugun miyangizni uch xil usulda sinab ko'ramiz!\n\n🧩 <b>1. Mantiqiy savol</b>\nOrolda rostgo'ylar doim rost, yolg'onchilar doim yolg'on gapiradi. Uch kishi shunday dedi:\nA: «Bizning orada aynan bitta yolg'onchi bor.»\nB: «Bizning orada aynan ikkita yolg'onchi bor.»\nC: «Hammamiz yolg'onchimiz.»\nUlardan kim rostgo'y?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nTenglamani yeching: 3 · (x + 8) = 5x − 4.\n\n📗 <b>3. 7–8-sinflar uchun</b>\na ning qanday qiymatida (a − 3)x + 2a = 5x + 16 tenglama cheksiz ko'p yechimga ega bo'ladi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingiz «matematikadan zo'rman» deb maqtanyaptimi? Shu savollarni yuboring, ko'raylik, haqiqatan ham zo'rmikan! 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) B 2) 14 3) 8",
+ "yechimlar": "1) C rostgo'y bo'lsa, «hammamiz yolg'onchimiz» deyishi qarama-qarshilik, demak C yolg'onchi. A va B gaplari bir vaqtda rost bo'lolmaydi. A rost bo'lsa, yolg'onchi faqat C, unda B ham rostgo'y bo'lib qoladi va B gapi yolg'on chiqadi, bu mumkin emas. Ikkalasi yolg'on bo'lsa, hamma yolg'onchi bo'lib, C gapi rost chiqadi, bu ham mumkin emas. Demak A yolg'onchi, B rostgo'y, C yolg'onchi.\n2) 3x + 24 = 5x − 4, bundan 2x = 28, x = 14. Tekshiruv: 3 · 22 = 66 va 5 · 14 − 4 = 66.\n3) Qavsni ochib, (a − 3)x + 2a = 5x + 16 ni olamiz. Cheksiz ko'p yechim uchun x oldidagi koeffitsiyentlar va ozod hadlar teng bo'lishi kerak: a − 3 = 5, demak a = 8. Ozod hadlar: 2 · 8 = 16 ham to'g'ri keladi.",
  "e_lon_qilindi": false
 }

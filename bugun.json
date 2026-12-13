@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-12",
+ "sana": "2026-12-13",
  "xabar_idlar": [
-  462
+  463
  ],
- "post": "🔍 Bugun miyangizni uch xil usulda sinab ko'ramiz!\n\n🧩 <b>1. Mantiqiy savol</b>\nOrolda rostgo'ylar doim rost, yolg'onchilar doim yolg'on gapiradi. Uch kishi shunday dedi:\nA: «Bizning orada aynan bitta yolg'onchi bor.»\nB: «Bizning orada aynan ikkita yolg'onchi bor.»\nC: «Hammamiz yolg'onchimiz.»\nUlardan kim rostgo'y?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nTenglamani yeching: 3 · (x + 8) = 5x − 4.\n\n📗 <b>3. 7–8-sinflar uchun</b>\na ning qanday qiymatida (a − 3)x + 2a = 5x + 16 tenglama cheksiz ko'p yechimga ega bo'ladi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingiz «matematikadan zo'rman» deb maqtanyaptimi? Shu savollarni yuboring, ko'raylik, haqiqatan ham zo'rmikan! 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) B 2) 14 3) 8",
- "yechimlar": "1) C rostgo'y bo'lsa, «hammamiz yolg'onchimiz» deyishi qarama-qarshilik, demak C yolg'onchi. A va B gaplari bir vaqtda rost bo'lolmaydi. A rost bo'lsa, yolg'onchi faqat C, unda B ham rostgo'y bo'lib qoladi va B gapi yolg'on chiqadi, bu mumkin emas. Ikkalasi yolg'on bo'lsa, hamma yolg'onchi bo'lib, C gapi rost chiqadi, bu ham mumkin emas. Demak A yolg'onchi, B rostgo'y, C yolg'onchi.\n2) 3x + 24 = 5x − 4, bundan 2x = 28, x = 14. Tekshiruv: 3 · 22 = 66 va 5 · 14 − 4 = 66.\n3) Qavsni ochib, (a − 3)x + 2a = 5x + 16 ni olamiz. Cheksiz ko'p yechim uchun x oldidagi koeffitsiyentlar va ozod hadlar teng bo'lishi kerak: a − 3 = 5, demak a = 8. Ozod hadlar: 2 · 8 = 16 ham to'g'ri keladi.",
+ "post": "🔥 Bugun miyangizni charxlaydigan 3 ta savol sizni kutmoqda!\n\n🧩 <b>1. Mantiqiy savol</b>\nOtam mendan 28 yosh katta. 4 yil oldin u mendan roppa-rosa 5 marta katta edi. Hozir otam necha yoshda?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nHisoblang: 4,5 : 0,15 − 0,6 · 0,5\n\n📗 <b>3. 7–8-sinflar uchun</b>\nABC uchburchakning AB tomonida D nuqta, BC tomonida E nuqta olingan va DE kesma AC ga parallel. Agar BD = 4, DA = 6, DE = 6 bo'lsa, AC necha birlikka teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nUchala savolni ham yecha olsangiz, siz haqiqiy \"Algebrain\"siz! Sinfdoshingizga yuboring-chi, u ham uddalay oladimi? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 39 2) 29,7 3) 15",
+ "yechimlar": "1) O'g'lining yoshi x bo'lsin, otasi x + 28. 4 yil oldin: x + 28 − 4 = 5(x − 4), ya'ni x + 24 = 5x − 20, bundan x = 11. Otasi 11 + 28 = 39 yosh.\n2) 4,5 : 0,15 = 30, 0,6 · 0,5 = 0,3. Natija: 30 − 0,3 = 29,7.\n3) DE ∥ AC bo'lgani uchun BDE va BAC uchburchaklar o'xshash. BA = 4 + 6 = 10, BD/BA = DE/AC, ya'ni 4/10 = 6/AC, bundan AC = 15.",
  "e_lon_qilindi": false
 }

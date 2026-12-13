@@ -17,3 +17,4 @@
 2026-12-10: O'rindiqda o'tirish mantig'i, ikki ishchining ish unumdorligi, narvon va Pifagor teoremasi
 2026-12-11: Noto'g'ri yurgan soat, suv osti kemasi (manfiy sonlar), tengsizliklar sistemasining butun yechimlari
 2026-12-12: Rostgo'y va yolg'onchilar, oddiy tenglama, parametrli chiziqli tenglama
+2026-12-13: Otaning yoshi haqida jumboq, o'nli kasrlarni hisoblash, o'xshash uchburchaklarda tomonni topish

@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-13",
+ "sana": "2026-12-14",
  "xabar_idlar": [
-  463
+  464
  ],
- "post": "🔥 Bugun miyangizni charxlaydigan 3 ta savol sizni kutmoqda!\n\n🧩 <b>1. Mantiqiy savol</b>\nOtam mendan 28 yosh katta. 4 yil oldin u mendan roppa-rosa 5 marta katta edi. Hozir otam necha yoshda?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nHisoblang: 4,5 : 0,15 − 0,6 · 0,5\n\n📗 <b>3. 7–8-sinflar uchun</b>\nABC uchburchakning AB tomonida D nuqta, BC tomonida E nuqta olingan va DE kesma AC ga parallel. Agar BD = 4, DA = 6, DE = 6 bo'lsa, AC necha birlikka teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nUchala savolni ham yecha olsangiz, siz haqiqiy \"Algebrain\"siz! Sinfdoshingizga yuboring-chi, u ham uddalay oladimi? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 39 2) 29,7 3) 15",
- "yechimlar": "1) O'g'lining yoshi x bo'lsin, otasi x + 28. 4 yil oldin: x + 28 − 4 = 5(x − 4), ya'ni x + 24 = 5x − 20, bundan x = 11. Otasi 11 + 28 = 39 yosh.\n2) 4,5 : 0,15 = 30, 0,6 · 0,5 = 0,3. Natija: 30 − 0,3 = 29,7.\n3) DE ∥ AC bo'lgani uchun BDE va BAC uchburchaklar o'xshash. BA = 4 + 6 = 10, BD/BA = DE/AC, ya'ni 4/10 = 6/AC, bundan AC = 15.",
+ "post": "Miyangizni charxlashga tayyormisiz? Bugun 3 ta savol sizni kutmoqda! 🚀\n\n🧩 <b>1. Mantiqiy savol</b>\nKetma-ketlikda keyingi sonni toping: 4, 9, 19, 39, 79, ...\n\n📘 <b>2. 5–6-sinflar uchun</b>\nKitobda 120 bet bor. Birinchi kuni kitobning 2/5 qismi o'qildi, ikkinchi kuni qolgan betlarning 1/3 qismi o'qildi. Kitobning necha beti o'qilmay qoldi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nx + y = 14 va x² − y² = 56 bo'lsa, x · y ning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring. Qani, u sizdan tezroq yecha olarmikan? 😏\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 159 2) 48 3) 45",
+ "yechimlar": "1) Har bir had oldingisining 2 baravariga 1 qo'shilganiga teng: 79 · 2 + 1 = 159.\n2) 120 · 2/5 = 48 bet o'qildi, qolgani 72 bet. Ikkinchi kuni 72 · 1/3 = 24 bet o'qildi. Qolgan: 72 − 24 = 48 bet.\n3) x² − y² = (x − y)(x + y) = 56 va x + y = 14 bo'lgani uchun x − y = 4. Bundan x = 9, y = 5, demak x · y = 45.",
  "e_lon_qilindi": false
 }

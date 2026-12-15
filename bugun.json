@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-14",
+ "sana": "2026-12-16",
  "xabar_idlar": [
-  464
+  465
  ],
- "post": "Miyangizni charxlashga tayyormisiz? Bugun 3 ta savol sizni kutmoqda! 🚀\n\n🧩 <b>1. Mantiqiy savol</b>\nKetma-ketlikda keyingi sonni toping: 4, 9, 19, 39, 79, ...\n\n📘 <b>2. 5–6-sinflar uchun</b>\nKitobda 120 bet bor. Birinchi kuni kitobning 2/5 qismi o'qildi, ikkinchi kuni qolgan betlarning 1/3 qismi o'qildi. Kitobning necha beti o'qilmay qoldi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nx + y = 14 va x² − y² = 56 bo'lsa, x · y ning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring. Qani, u sizdan tezroq yecha olarmikan? 😏\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 159 2) 48 3) 45",
- "yechimlar": "1) Har bir had oldingisining 2 baravariga 1 qo'shilganiga teng: 79 · 2 + 1 = 159.\n2) 120 · 2/5 = 48 bet o'qildi, qolgani 72 bet. Ikkinchi kuni 72 · 1/3 = 24 bet o'qildi. Qolgan: 72 − 24 = 48 bet.\n3) x² − y² = (x − y)(x + y) = 56 va x + y = 14 bo'lgani uchun x − y = 4. Bundan x = 9, y = 5, demak x · y = 45.",
+ "post": "Bugungi savollar miyangizni charxlaydi! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nDevor soati 6 marta urishi uchun 15 soniya ketadi (birinchi zarbadan oxirgi zarbagacha). Shu soat 12 marta urishi uchun necha soniya ketadi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\n6 ta bir xil ishchi ishni 20 kunda tugatadi. Ish boshlangandan 5 kun o'tgach, ularga yana 3 ta xuddi shunday ishchi qo'shildi. Ish boshidan hisoblaganda, u jami necha kunda tugaydi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nx + 2y = 11 va 2x + y = 10 bo'lsa, x² + y² ning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring va ayting: \"Agar sen mendan aqllisan desang, isbotla!\" 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 33 soniya 2) 15 kun 3) 25",
+ "yechimlar": "1) 6 ta zarbada 5 ta oraliq bor: 15 : 5 = 3 soniya. 12 ta zarbada 11 ta oraliq bor: 11 · 3 = 33 soniya.\n2) Butun ish 6 · 20 = 120 ishchi-kun. 5 kunda 6 · 5 = 30 bajarildi, qolgani 90. 9 ishchi 90 : 9 = 10 kunda tugatadi. Jami 5 + 10 = 15 kun.\n3) Tenglamalarni qo'shsak 3x + 3y = 21, x + y = 7. Ayirsak x − y = −1. Demak x = 3, y = 4 va x² + y² = 9 + 16 = 25.",
  "e_lon_qilindi": false
 }

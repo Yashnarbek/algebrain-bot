@@ -6,5 +6,5 @@
  "post": "Bugungi savollar miyangizni charxlaydi! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nDevor soati 6 marta urishi uchun 15 soniya ketadi (birinchi zarbadan oxirgi zarbagacha). Shu soat 12 marta urishi uchun necha soniya ketadi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\n6 ta bir xil ishchi ishni 20 kunda tugatadi. Ish boshlangandan 5 kun o'tgach, ularga yana 3 ta xuddi shunday ishchi qo'shildi. Ish boshidan hisoblaganda, u jami necha kunda tugaydi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nx + 2y = 11 va 2x + y = 10 bo'lsa, x² + y² ning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring va ayting: \"Agar sen mendan aqllisan desang, isbotla!\" 😎\n\n🧠 Algebrain | @mathyuksalish",
  "javoblar": "1) 33 soniya 2) 15 kun 3) 25",
  "yechimlar": "1) 6 ta zarbada 5 ta oraliq bor: 15 : 5 = 3 soniya. 12 ta zarbada 11 ta oraliq bor: 11 · 3 = 33 soniya.\n2) Butun ish 6 · 20 = 120 ishchi-kun. 5 kunda 6 · 5 = 30 bajarildi, qolgani 90. 9 ishchi 90 : 9 = 10 kunda tugatadi. Jami 5 + 10 = 15 kun.\n3) Tenglamalarni qo'shsak 3x + 3y = 21, x + y = 7. Ayirsak x − y = −1. Demak x = 3, y = 4 va x² + y² = 9 + 16 = 25.",
- "e_lon_qilindi": false
+ "e_lon_qilindi": true
 }

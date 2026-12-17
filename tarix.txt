@@ -20,3 +20,4 @@
 2026-12-13: Otaning yoshi haqida jumboq, o'nli kasrlarni hisoblash, o'xshash uchburchaklarda tomonni topish
 2026-12-14: Ketma-ketlik (2x+1), kitob betlari kasrlari, x²−y² li tenglamalar sistemasi
 2026-12-16: Soat zarbalari, ishchilar soni va ish muddati, tenglamalar sistemasi
+2026-12-17: Ketma-ketlik (n+1)²−1, o'rta arifmetik orqali qo'shilgan son, murakkab ildizlar yig'indisi

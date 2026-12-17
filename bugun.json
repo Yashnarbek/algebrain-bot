@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-16",
+ "sana": "2026-12-17",
  "xabar_idlar": [
-  465
+  467
  ],
- "post": "Bugungi savollar miyangizni charxlaydi! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nDevor soati 6 marta urishi uchun 15 soniya ketadi (birinchi zarbadan oxirgi zarbagacha). Shu soat 12 marta urishi uchun necha soniya ketadi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\n6 ta bir xil ishchi ishni 20 kunda tugatadi. Ish boshlangandan 5 kun o'tgach, ularga yana 3 ta xuddi shunday ishchi qo'shildi. Ish boshidan hisoblaganda, u jami necha kunda tugaydi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nx + 2y = 11 va 2x + y = 10 bo'lsa, x² + y² ning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring va ayting: \"Agar sen mendan aqllisan desang, isbotla!\" 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 33 soniya 2) 15 kun 3) 25",
- "yechimlar": "1) 6 ta zarbada 5 ta oraliq bor: 15 : 5 = 3 soniya. 12 ta zarbada 11 ta oraliq bor: 11 · 3 = 33 soniya.\n2) Butun ish 6 · 20 = 120 ishchi-kun. 5 kunda 6 · 5 = 30 bajarildi, qolgani 90. 9 ishchi 90 : 9 = 10 kunda tugatadi. Jami 5 + 10 = 15 kun.\n3) Tenglamalarni qo'shsak 3x + 3y = 21, x + y = 7. Ayirsak x − y = −1. Demak x = 3, y = 4 va x² + y² = 9 + 16 = 25.",
- "e_lon_qilindi": true
+ "post": "🔥 Bugun miyangiz uchun uchta yangi sinov bor – tayyormisiz?\n\n🧩 <b>1. Mantiqiy savol</b>\n3, 8, 15, 24, 35, ... ketma-ketlikning 10-hadini toping.\n\n📘 <b>2. 5–6-sinflar uchun</b>\nBeshta sonning o'rta arifmetigi 12 ga teng. Ularga yana bitta son qo'shilganda, o'rta arifmetik 14 ga teng bo'ldi. Qo'shilgan sonni toping.\n\n📗 <b>3. 7–8-sinflar uchun</b>\n√(7 + 4√3) + √(7 − 4√3) ifodaning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring – qani, u sizdan tezroq yechib ko'rarmikan? 😏 Eng zo'rini bugun aniqlaymiz! 🏆\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 120 2) 24 3) 4",
+ "yechimlar": "1) Hadlar (n+1)² − 1 qonuniyati bilan tuzilgan: 3 = 2²−1, 8 = 3²−1, 15 = 4²−1. 10-had = 11² − 1 = 120.\n2) Beshta sonning yig'indisi 5 · 12 = 60. Oltita sonning yig'indisi 6 · 14 = 84. Qo'shilgan son 84 − 60 = 24.\n3) 7 + 4√3 = (2 + √3)² va 7 − 4√3 = (2 − √3)². Demak, ifoda (2 + √3) + (2 − √3) = 4 ga teng.",
+ "e_lon_qilindi": false
 }

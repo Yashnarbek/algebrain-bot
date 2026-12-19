@@ -22,3 +22,4 @@
 2026-12-16: Soat zarbalari, ishchilar soni va ish muddati, tenglamalar sistemasi
 2026-12-17: Ketma-ketlik (n+1)²−1, o'rta arifmetik orqali qo'shilgan son, murakkab ildizlar yig'indisi
 2026-12-18: Uchburchaklar sanash (gugurt), chiziqli tenglama, trapetsiya diagonallari va o'xshash uchburchaklar yuzi
+2026-12-19: Sehrli kvadrat markazi, o'rta arifmetik (o'g'il va qizlar bo'yi), chiziqli tenglamalar sistemasi

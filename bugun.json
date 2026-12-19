@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-18",
+ "sana": "2026-12-19",
  "xabar_idlar": [
-  468
+  469
  ],
- "post": "⚡ Bugungi savollar miyangizni qizdirib yuboradi!\n\n🧩 <b>1. Mantiqiy savol</b>\nGugurt cho'plaridan tomoni 3 ta cho'pdan iborat katta teng tomonli uchburchak yasalgan. U ichidan cho'plar bilan tomoni 1 cho'pga teng bo'lgan 9 ta kichik uchburchakka bo'lingan. Shu shaklda jami nechta uchburchak bor (har qanday o'lchamdagi, yuqoriga ham, pastga ham qaragan)?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSonning 4 baravaridan 12 ni ayirsak, shu sonning 2 baravariga 18 ni qo'shganga teng bo'ladi. Bu son nechiga teng?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nABCD trapetsiyada AD va BC asoslar, AD = 12, BC = 20. Diagonallari O nuqtada kesishadi. AOD uchburchakning yuzi 18 ga teng bo'lsa, BOC uchburchakning yuzi nechaga teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nHammasini birinchi bo'lib yechib, sinfdoshlaringizni lol qoldirishni xohlaysizmi? Savollarni ularga yuboring – qani, kim ko'proq to'g'ri javob topar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 13 2) 15 3) 50",
- "yechimlar": "1) Yuqoriga qaragan: tomoni 1 li 6 ta, tomoni 2 li 3 ta, tomoni 3 li 1 ta, jami 10 ta. Pastga qaragan: faqat tomoni 1 li 3 ta. Jami 10 + 3 = 13.\n2) 4x − 12 = 2x + 18, bundan 2x = 30, x = 15. Tekshiruv: 60 − 12 = 48 va 30 + 18 = 48.\n3) AOD va BOC uchburchaklar o'xshash, o'xshashlik koeffitsiyenti 12 : 20 = 3 : 5. Yuzlar nisbati 9 : 25, shuning uchun BOC yuzi = 18 · 25 / 9 = 50.",
+ "post": "🔥 Bugun miyangiz uchun yengil emas, ammo juda qiziqarli mashq bor!\n\n🧩 <b>1. Mantiqiy savol</b>\n3×3 sehrli kvadratning (har bir satr, ustun va ikkala diagonal bo'yicha yig'indilar teng) markaziy katagida 14 soni turibdi. Yuqori chap burchakda 9 bor. Quyi o'ng burchakdagi son nechaga teng?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSinfda 10 ta o'g'il va 20 ta qiz bor. O'g'illarning o'rtacha bo'yi 150 sm, qizlarniki esa 156 sm. Butun sinf o'quvchilarining o'rtacha bo'yi necha santimetr?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nUshbu tenglamalar sistemasi berilgan: 3x + 2y = 19 va 2x + 3y = 21. x · y ko'paytma nechaga teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring-chi, u bu uchala savolni ham xatosiz yecha oladimi? Ko'rib qo'ying, kim chaqqonroq ekan! 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 19 2) 154 3) 15",
+ "yechimlar": "1) Markaziy katak orqali o'tuvchi har bir chiziqda yig'indi 3 · 14 = 42 bo'ladi. Diagonalda 9 + 14 + x = 42 bo'lgani uchun x = 19.\n2) Bo'ylar yig'indisi 10 · 150 + 20 · 156 = 1500 + 3120 = 4620. O'rtacha bo'y 4620 : 30 = 154.\n3) Tenglamalarni ayirsak x − y = −2 bo'ladi. Qo'shsak 5x + 5y = 40, ya'ni x + y = 8. Bundan x = 3, y = 5, demak x · y = 15.",
  "e_lon_qilindi": false
 }

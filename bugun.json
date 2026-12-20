@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-19",
+ "sana": "2026-12-20",
  "xabar_idlar": [
-  469
+  470
  ],
- "post": "🔥 Bugun miyangiz uchun yengil emas, ammo juda qiziqarli mashq bor!\n\n🧩 <b>1. Mantiqiy savol</b>\n3×3 sehrli kvadratning (har bir satr, ustun va ikkala diagonal bo'yicha yig'indilar teng) markaziy katagida 14 soni turibdi. Yuqori chap burchakda 9 bor. Quyi o'ng burchakdagi son nechaga teng?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSinfda 10 ta o'g'il va 20 ta qiz bor. O'g'illarning o'rtacha bo'yi 150 sm, qizlarniki esa 156 sm. Butun sinf o'quvchilarining o'rtacha bo'yi necha santimetr?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nUshbu tenglamalar sistemasi berilgan: 3x + 2y = 19 va 2x + 3y = 21. x · y ko'paytma nechaga teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring-chi, u bu uchala savolni ham xatosiz yecha oladimi? Ko'rib qo'ying, kim chaqqonroq ekan! 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 19 2) 154 3) 15",
- "yechimlar": "1) Markaziy katak orqali o'tuvchi har bir chiziqda yig'indi 3 · 14 = 42 bo'ladi. Diagonalda 9 + 14 + x = 42 bo'lgani uchun x = 19.\n2) Bo'ylar yig'indisi 10 · 150 + 20 · 156 = 1500 + 3120 = 4620. O'rtacha bo'y 4620 : 30 = 154.\n3) Tenglamalarni ayirsak x − y = −2 bo'ladi. Qo'shsak 5x + 5y = 40, ya'ni x + y = 8. Bundan x = 3, y = 5, demak x · y = 15.",
+ "post": "🔥 Bugun miyangizni gugurt, poyezd va uchburchaklar sinovdan o'tkazadi!\n\n🧩 <b>1. Mantiqiy savol</b>\n6 ta bir xil gugurt cho'pi bor. Ularni sindirmasdan va faqat uchlari bilan tutashtirib, 4 ta teng tomonli uchburchak hosil qilish mumkin. Hosil bo'lgan jism nima deb ataladi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nUzunligi 200 metr bo'lgan poyezd 20 m/s tezlik bilan harakatlanmoqda. U uzunligi 400 metr bo'lgan tunnelga kirdi. Poyezd tunneldan butunlay chiqib bo'lishi uchun necha soniya kerak bo'ladi?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nABC uchburchakda M nuqta AB tomonda, N nuqta BC tomonda yotadi va MN to'g'ri chiziq AC ga parallel. BM = 4, MA = 6, ABC uchburchakning perimetri 35 ga teng. BMN uchburchakning perimetrini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va ayting: \"Mendan tezroq yechib ko'r-chi!\" Kim birinchi bo'larkin? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) tetraedr (uchburchakli piramida) 2) 30 soniya 3) 14",
+ "yechimlar": "1) 3 ta cho'pdan asos uchburchak yasaladi, qolgan 3 ta cho'p asosning uchlaridan yuqoriga ko'tarilib, bitta nuqtada tutashadi. Natijada 4 ta yog' hosil bo'ladi: bu uchburchakli piramida, ya'ni tetraedr.\n2) Poyezd o'tadigan yo'l uzunligi 200 + 400 = 600 m (poyezd uzunligi va tunnel uzunligi yig'indisi). Vaqt = 600 : 20 = 30 soniya.\n3) MN ∥ AC bo'lgani uchun BMN va BAC uchburchaklar o'xshash. O'xshashlik koeffitsiyenti BM : BA = 4 : 10 = 0,4. Perimetr = 35 · 0,4 = 14.",
  "e_lon_qilindi": false
 }

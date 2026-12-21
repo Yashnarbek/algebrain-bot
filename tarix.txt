@@ -24,3 +24,4 @@
 2026-12-18: Uchburchaklar sanash (gugurt), chiziqli tenglama, trapetsiya diagonallari va o'xshash uchburchaklar yuzi
 2026-12-19: Sehrli kvadrat markazi, o'rta arifmetik (o'g'il va qizlar bo'yi), chiziqli tenglamalar sistemasi
 2026-12-20: Gugurt cho'plaridan tetraedr, poyezd va tunnel harakat masalasi, o'xshash uchburchaklar perimetri
+2026-12-21: Soat millari ustma-ust tushishi, 12345679 × 63 raqamlari yig'indisi, ketma-ket juft sonlar tenglamasi

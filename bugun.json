@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-21",
+ "sana": "2026-12-22",
  "xabar_idlar": [
-  471
+  472
  ],
- "post": "Bugun miyangiz uchun uchta qiziq topishmoq bor! 🔥\n\n🧩 <b>1. Mantiqiy savol</b>\nSoat 12:00 da soat mili va minut mili ustma-ust turibdi. Shundan keyingi 12 soat ichida (12:00 va 24:00 ni hisobga olmay) ular necha marta ustma-ust tushadi?\n\n📘 <b>2. 5–6-sinflar uchun</b>\n12345679 × 63 ko'paytmaning raqamlari yig'indisini toping.\n\n📗 <b>3. 7–8-sinflar uchun</b>\nBeshta ketma-ket juft son yig'indisi 2020 ga teng. Shu sonlarning eng kattasini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring va ko'ring: u sizdan tezroq yechib qo'yarmikan? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 10 2) 63 3) 408",
- "yechimlar": "1) Millar har 12/11 soatda bir marta ustma-ust tushadi, ya'ni 12:00 dan keyin k·12/11 soatda. k = 1, 2, ..., 10 uchun vaqt 12 soatdan kichik, k = 11 da esa aynan 24:00 bo'ladi. Demak, 10 marta.\n2) 12345679 × 9 = 111111111, shuning uchun 12345679 × 63 = 111111111 × 7 = 777777777. Raqamlar yig'indisi 9 × 7 = 63.\n3) Sonlar x, x+2, x+4, x+6, x+8 bo'lsin. Yig'indi 5x + 20 = 2020, demak x = 400. Eng katta son 400 + 8 = 408.",
+ "post": "🔥 Bugungi 3 ta savol miyangizni qizdirib yuboradi!\n\n🧩 <b>1. Mantiqiy savol</b>\nHar xil harflar har xil raqamni bildiradi. ABCD × 9 = DCBA tenglik to'g'ri bo'lsa, ABCD to'rt xonali sonni toping.\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSinfda 40 ta o'quvchi bor, ularning 35 foizi qizlar. Sinfga yana bir nechta o'g'il bola kelgach, qizlar ulushi 28 foiz bo'ldi. Sinfga nechta o'g'il bola kelgan?\n\n📗 <b>3. 7–8-sinflar uchun</b>\n3x − 2y = 11 va 2x + 5y = 20 tenglamalar sistemasi berilgan. x · y ko'paytmaning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va aytib qo'ying: \"Birinchi savolni 1 daqiqada yechaman!\" Qani, u sizga yetib olarmikan? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 1089 2) 10 3) 10",
+ "yechimlar": "1) 9 · ABCD ham to'rt xonali son bo'lishi uchun ABCD kichik yoki teng 1111, demak A = 1. 9 · D soni 1 bilan tugashi kerak, demak D = 9. Tenglamadan 89B − C + 8 = 0 kelib chiqadi, shundan B = 0, C = 8. Tekshiruv: 1089 · 9 = 9801.\n2) Qizlar 40 · 0,35 = 14 ta. Qizlar ulushi 28 foiz bo'lsa, sinfda jami 14 : 0,28 = 50 ta o'quvchi bo'ladi. Demak 50 − 40 = 10 ta o'g'il bola kelgan.\n3) Birinchi tenglamani 5 ga, ikkinchisini 2 ga ko'paytirib qo'shamiz: 15x + 4x = 55 + 40, ya'ni 19x = 95 va x = 5. Ikkinchi tenglamadan 10 + 5y = 20, y = 2. Demak xy = 10.",
  "e_lon_qilindi": false
 }

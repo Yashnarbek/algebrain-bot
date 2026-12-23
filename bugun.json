@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-22",
+ "sana": "2026-12-23",
  "xabar_idlar": [
-  472
+  473
  ],
- "post": "🔥 Bugungi 3 ta savol miyangizni qizdirib yuboradi!\n\n🧩 <b>1. Mantiqiy savol</b>\nHar xil harflar har xil raqamni bildiradi. ABCD × 9 = DCBA tenglik to'g'ri bo'lsa, ABCD to'rt xonali sonni toping.\n\n📘 <b>2. 5–6-sinflar uchun</b>\nSinfda 40 ta o'quvchi bor, ularning 35 foizi qizlar. Sinfga yana bir nechta o'g'il bola kelgach, qizlar ulushi 28 foiz bo'ldi. Sinfga nechta o'g'il bola kelgan?\n\n📗 <b>3. 7–8-sinflar uchun</b>\n3x − 2y = 11 va 2x + 5y = 20 tenglamalar sistemasi berilgan. x · y ko'paytmaning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va aytib qo'ying: \"Birinchi savolni 1 daqiqada yechaman!\" Qani, u sizga yetib olarmikan? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 1089 2) 10 3) 10",
- "yechimlar": "1) 9 · ABCD ham to'rt xonali son bo'lishi uchun ABCD kichik yoki teng 1111, demak A = 1. 9 · D soni 1 bilan tugashi kerak, demak D = 9. Tenglamadan 89B − C + 8 = 0 kelib chiqadi, shundan B = 0, C = 8. Tekshiruv: 1089 · 9 = 9801.\n2) Qizlar 40 · 0,35 = 14 ta. Qizlar ulushi 28 foiz bo'lsa, sinfda jami 14 : 0,28 = 50 ta o'quvchi bo'ladi. Demak 50 − 40 = 10 ta o'g'il bola kelgan.\n3) Birinchi tenglamani 5 ga, ikkinchisini 2 ga ko'paytirib qo'shamiz: 15x + 4x = 55 + 40, ya'ni 19x = 95 va x = 5. Ikkinchi tenglamadan 10 + 5y = 20, y = 2. Demak xy = 10.",
+ "post": "🔥 Bugun miyangiz uchun uchta yangi sinov bor – tayyormisiz? 🧠\n\n🧩 <b>1. Mantiqiy savol</b>\n3×3 sehrli kvadratda har bir qator, har bir ustun va ikkala diagonal yig'indisi o'zaro teng. Kvadratning yuqori qatorida chapda 12, o'ngda 10 turibdi, o'rta qatorda chapda 7 turibdi. Pastki qatorning o'rtasidagi son nechta?\n12 | ? | 10\n7 | ? | ?\n? | ? | ?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nMen bir sonni o'yladim. Uni 5 ga ko'paytirib, 9 ni ayirdim. Xuddi shu sonni 2 ga ko'paytirib, 12 ni qo'shsam, ikkala natija teng chiqdi. Men qaysi sonni o'ylagan edim?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nTarkibida 90% suv bo'lgan 40 kg uzum quritildi, natijada mayizning tarkibida 20% suv qoldi. Necha kilogramm mayiz hosil bo'ldi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nSinfdoshingizga yuboring va ayting: \"Uchovini ham yecha olsang, haqiqiy matematikasan!\" Qani, kim birinchi bo'lar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 13 2) 7 3) 5",
+ "yechimlar": "1) Yig'indi s bo'lsin, markazdagi son s/3. Chap ustundan pastki chap katak s − 19, anti-diagonaldan 10 + s/3 + s − 19 = s, bundan s/3 = 9, s = 27. Pastki chap katak 8, pastki qator 8 + x + 6 = 27, demak x = 13.\n2) 5x − 9 = 2x + 12, 3x = 21, x = 7. Tekshirish: 35 − 9 = 26 va 14 + 12 = 26.\n3) Quruq modda 40 · 0,1 = 4 kg. Mayizda u 80% ni tashkil qiladi, shuning uchun mayiz massasi 4 : 0,8 = 5 kg.",
  "e_lon_qilindi": false
 }

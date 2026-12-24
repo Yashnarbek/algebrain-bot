@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-23",
+ "sana": "2026-12-24",
  "xabar_idlar": [
-  473
+  474
  ],
- "post": "🔥 Bugun miyangiz uchun uchta yangi sinov bor – tayyormisiz? 🧠\n\n🧩 <b>1. Mantiqiy savol</b>\n3×3 sehrli kvadratda har bir qator, har bir ustun va ikkala diagonal yig'indisi o'zaro teng. Kvadratning yuqori qatorida chapda 12, o'ngda 10 turibdi, o'rta qatorda chapda 7 turibdi. Pastki qatorning o'rtasidagi son nechta?\n12 | ? | 10\n7 | ? | ?\n? | ? | ?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nMen bir sonni o'yladim. Uni 5 ga ko'paytirib, 9 ni ayirdim. Xuddi shu sonni 2 ga ko'paytirib, 12 ni qo'shsam, ikkala natija teng chiqdi. Men qaysi sonni o'ylagan edim?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nTarkibida 90% suv bo'lgan 40 kg uzum quritildi, natijada mayizning tarkibida 20% suv qoldi. Necha kilogramm mayiz hosil bo'ldi?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nSinfdoshingizga yuboring va ayting: \"Uchovini ham yecha olsang, haqiqiy matematikasan!\" Qani, kim birinchi bo'lar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 13 2) 7 3) 5",
- "yechimlar": "1) Yig'indi s bo'lsin, markazdagi son s/3. Chap ustundan pastki chap katak s − 19, anti-diagonaldan 10 + s/3 + s − 19 = s, bundan s/3 = 9, s = 27. Pastki chap katak 8, pastki qator 8 + x + 6 = 27, demak x = 13.\n2) 5x − 9 = 2x + 12, 3x = 21, x = 7. Tekshirish: 35 − 9 = 26 va 14 + 12 = 26.\n3) Quruq modda 40 · 0,1 = 4 kg. Mayizda u 80% ni tashkil qiladi, shuning uchun mayiz massasi 4 : 0,8 = 5 kg.",
+ "post": "🎄 Yil tugashiga sanoqli kunlar qoldi, miyani charxlashni esa to'xtatmaymiz!\n\n🧩 <b>1. Mantiqiy savol</b>\nDaryoning bir qirg'og'ida 2 ta katta odam va 2 ta bola bor. Qayiq yoki bitta katta odamni, yoki ko'pi bilan ikkita bolani ko'tara oladi (katta odam va bola birga sig'maydi). Hamma narigi qirg'oqqa o'tishi uchun qayiq daryoni jami kamida necha marta kesib o'tishi kerak? (Har bir o'tish bir yo'nalishda sanaladi.)\n\n📘 <b>2. 5–6-sinflar uchun</b>\nIkki sonning yig'indisi 9,4 ga, ayirmasi 2,6 ga teng. Kichik sonni toping.\n\n📗 <b>3. 7–8-sinflar uchun</b>\n3(x − 2) + 4 = 2(x + 5) − 1 tenglama berilgan. 2x − 5 ifodaning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring. Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 9 2) 3,4 3) 17",
+ "yechimlar": "1) Har bir katta odamni o'tkazish uchun 4 ta o'tish kerak: ikki bola o'tadi, biri qaytadi, katta odam o'tadi, narigi qirg'oqdagi bola qaytadi. Ikki katta odam uchun 8 ta o'tish, oxirida ikki bola o'tadi (+1), jami 9.\n2) Kichik son = (9,4 − 2,6) : 2 = 6,8 : 2 = 3,4. Tekshirish: katta son 6,0, 6,0 + 3,4 = 9,4 va 6,0 − 3,4 = 2,6.\n3) 3x − 6 + 4 = 2x + 10 − 1, ya'ni 3x − 2 = 2x + 9, bundan x = 11. Demak 2x − 5 = 22 − 5 = 17.",
  "e_lon_qilindi": false
 }

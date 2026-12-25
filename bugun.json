@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-24",
+ "sana": "2026-12-25",
  "xabar_idlar": [
-  474
+  475
  ],
- "post": "🎄 Yil tugashiga sanoqli kunlar qoldi, miyani charxlashni esa to'xtatmaymiz!\n\n🧩 <b>1. Mantiqiy savol</b>\nDaryoning bir qirg'og'ida 2 ta katta odam va 2 ta bola bor. Qayiq yoki bitta katta odamni, yoki ko'pi bilan ikkita bolani ko'tara oladi (katta odam va bola birga sig'maydi). Hamma narigi qirg'oqqa o'tishi uchun qayiq daryoni jami kamida necha marta kesib o'tishi kerak? (Har bir o'tish bir yo'nalishda sanaladi.)\n\n📘 <b>2. 5–6-sinflar uchun</b>\nIkki sonning yig'indisi 9,4 ga, ayirmasi 2,6 ga teng. Kichik sonni toping.\n\n📗 <b>3. 7–8-sinflar uchun</b>\n3(x − 2) + 4 = 2(x + 5) − 1 tenglama berilgan. 2x − 5 ifodaning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring. Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 9 2) 3,4 3) 17",
- "yechimlar": "1) Har bir katta odamni o'tkazish uchun 4 ta o'tish kerak: ikki bola o'tadi, biri qaytadi, katta odam o'tadi, narigi qirg'oqdagi bola qaytadi. Ikki katta odam uchun 8 ta o'tish, oxirida ikki bola o'tadi (+1), jami 9.\n2) Kichik son = (9,4 − 2,6) : 2 = 6,8 : 2 = 3,4. Tekshirish: katta son 6,0, 6,0 + 3,4 = 9,4 va 6,0 − 3,4 = 2,6.\n3) 3x − 6 + 4 = 2x + 10 − 1, ya'ni 3x − 2 = 2x + 9, bundan x = 11. Demak 2x − 5 = 22 − 5 = 17.",
+ "post": "🔥 Bugun miyangiz uchun uchta qiziqarli mashq tayyor!\n\n🧩 <b>1. Mantiqiy savol</b>\n3×3 sehrli kvadratga 9 ta ketma-ket natural son joylashtirilgan. Bu sonlarning yig'indisi 99 ga teng. Sehrli kvadratda har bir qator yig'indisi nechaga teng?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nAvtomobil 2 soat davomida soatiga 60 km tezlik bilan, keyin 3 soat davomida soatiga 80 km tezlik bilan yurdi. Butun yo'l davomidagi o'rtacha tezlik necha km/soat?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nAgar x + 1/x = 5 bo'lsa, x² + 1/x² ifodaning qiymati nechaga teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va ayting: \"Uchalasini ham yecha olasanmi?\" Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) 33 2) 72 3) 23",
+ "yechimlar": "1) Hamma sonlar yig'indisi 99, kvadratda 3 ta qator bor. Shuning uchun har bir qator yig'indisi 99 : 3 = 33.\n2) Butun yo'l 2·60 + 3·80 = 120 + 240 = 360 km, vaqt 2 + 3 = 5 soat. O'rtacha tezlik 360 : 5 = 72 km/soat.\n3) (x + 1/x)² = x² + 2 + 1/x² = 25. Demak, x² + 1/x² = 25 − 2 = 23.",
  "e_lon_qilindi": false
 }

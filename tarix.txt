@@ -29,3 +29,4 @@
 2026-12-23: Sehrli kvadratda yetishmayotgan son, tenglama bilan o'ylangan son, quritilgan uzumdagi suv foizi
 2026-12-24: Daryodan o'tish mantig'i, o'nli kasrlar yig'indi va ayirma, chiziqli tenglama
 2026-12-25: Sehrli kvadrat qator yig'indisi, o'rtacha tezlik, x + 1/x orqali x² + 1/x²
+2026-12-26: Rost-yolg'onchilar (3 kishi), sonlar EKUB va EKUK orqali, algebraik kasrlarni qisqartirish

@@ -1,10 +1,10 @@
 {
- "sana": "2026-12-25",
+ "sana": "2026-12-26",
  "xabar_idlar": [
-  475
+  476
  ],
- "post": "🔥 Bugun miyangiz uchun uchta qiziqarli mashq tayyor!\n\n🧩 <b>1. Mantiqiy savol</b>\n3×3 sehrli kvadratga 9 ta ketma-ket natural son joylashtirilgan. Bu sonlarning yig'indisi 99 ga teng. Sehrli kvadratda har bir qator yig'indisi nechaga teng?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nAvtomobil 2 soat davomida soatiga 60 km tezlik bilan, keyin 3 soat davomida soatiga 80 km tezlik bilan yurdi. Butun yo'l davomidagi o'rtacha tezlik necha km/soat?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nAgar x + 1/x = 5 bo'lsa, x² + 1/x² ifodaning qiymati nechaga teng?\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nDo'stingizga yuboring va ayting: \"Uchalasini ham yecha olasanmi?\" Qani, kim birinchi bo'lib to'g'ri javob topar ekan? 😎\n\n🧠 Algebrain | @mathyuksalish",
- "javoblar": "1) 33 2) 72 3) 23",
- "yechimlar": "1) Hamma sonlar yig'indisi 99, kvadratda 3 ta qator bor. Shuning uchun har bir qator yig'indisi 99 : 3 = 33.\n2) Butun yo'l 2·60 + 3·80 = 120 + 240 = 360 km, vaqt 2 + 3 = 5 soat. O'rtacha tezlik 360 : 5 = 72 km/soat.\n3) (x + 1/x)² = x² + 2 + 1/x² = 25. Demak, x² + 1/x² = 25 − 2 = 23.",
+ "post": "📣 Bugun miyangizni charxlaydigan 3 ta savol sizni kutmoqda! 🧠\n\n🧩 <b>1. Mantiqiy savol</b>\nAziz, Bobur va Komil haqida: ularning har biri yo faqat rost, yo faqat yolg'on gapiradi. Aziz: «Bobur yolg'onchi». Bobur: «Komil yolg'onchi». Komil: «Aziz ham, Bobur ham yolg'onchi». Ulardan qaysi biri rostgo'y?\n\n📘 <b>2. 5–6-sinflar uchun</b>\nIkki natural sonning EKUB i 12 ga, EKUK i 180 ga teng. Sonlardan biri 36 bo'lsa, ikkinchi son nechaga teng?\n\n📗 <b>3. 7–8-sinflar uchun</b>\nx = 2026 bo'lganda (x² − 9)/(x − 3) − (x² − 1)/(x + 1) ifodaning qiymatini toping.\n\n✍️ Javoblarni izohda shunday yozing: 1) ... 2) ... 3) ...\nNatijalar – bugun kechqurun!\n\nBu savollarni sinfdoshingizga yuboring, qani, u sizdan tezroq yechib ko'rsinchi! Kim kimdan aqlli ekanini bugun bilib olasiz! 😎\n\n🧠 Algebrain | @mathyuksalish",
+ "javoblar": "1) Bobur 2) 60 3) 4",
+ "yechimlar": "1) Komil rostgo'y bo'lsa, Aziz va Bobur yolg'onchi bo'lishi kerak. Unda Azizning «Bobur yolg'onchi» deganи rost bo'lib qoladi, bu ziddiyat. Aziz rostgo'y bo'lsa, Bobur yolg'onchi bo'ladi, lekin uning «Komil yolg'onchi» deganи rost chiqadi, bu ham ziddiyat. Demak Aziz va Komil yolg'onchi, Bobur rostgo'y.\n2) Ikki sonning ko'paytmasi EKUB · EKUK ga teng: 12 · 180 = 2160. Ikkinchi son 2160 : 36 = 60. Tekshiruv: EKUB(36; 60) = 12, EKUK(36; 60) = 180.\n3) (x² − 9)/(x − 3) = x + 3, (x² − 1)/(x + 1) = x − 1. Ayirma: (x + 3) − (x − 1) = 4.",
  "e_lon_qilindi": false
 }

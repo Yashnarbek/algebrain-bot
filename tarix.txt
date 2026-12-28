@@ -31,3 +31,4 @@
 2026-12-25: Sehrli kvadrat qator yig'indisi, o'rtacha tezlik, x + 1/x orqali x² + 1/x²
 2026-12-26: Rost-yolg'onchilar (3 kishi), sonlar EKUB va EKUK orqali, algebraik kasrlarni qisqartirish
 2026-12-27: Rost-yolg'onchilar (6 kishi), kitob narxi va qoldiq pul, parallel to'g'ri chiziq tenglamasi
+2026-12-28: Daryodan o'tish (2 katta, 2 bola), narxni ketma-ket oshirish va kamaytirish foizi, soya orqali daraxt balandligi
